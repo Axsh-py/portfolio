@@ -1,0 +1,2007 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Axsh Shreshtha — Head of AI | AI Automation Specialist · 3+ Years of Experience</title>
+<meta name="description" content="Axsh Shreshtha — Head of AI | AI Automation Specialist · 3+ Years of Experience. Also an LLM Engineer and Full Stack Developer based in Dubai, UAE. Building intelligent, scalable systems with LLM applications, AI agents and automation workflows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Syne:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#F4F0E9;
+  --ink:#151413;
+  --copper:#8A5A3B;
+  --muted:#6E6860;
+  --line:#DDD9D3;
+  --white:#FFFFFF;
+  --green:#2E9E5B;
+  --ghost:rgba(21,20,19,.045);
+  --gutter:clamp(24px,4.2vw,80px);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Inter",system-ui,-apple-system,sans-serif;
+  background:var(--bg);color:var(--ink);
+  font-size:17px;line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:clip;
+}
+body.locked{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:none;color:inherit;text-align:left}
+::selection{background:var(--copper);color:#fff}
+.wrap{padding-left:var(--gutter);padding-right:var(--gutter)}
+.eyebrow{font-size:11.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.eyebrow b{color:var(--copper);font-weight:600}
+h1,h2,h3,.display{font-family:"Poppins",sans-serif;font-weight:600}
+h2{font-size:clamp(44px,5.2vw,84px);line-height:1.04;letter-spacing:-.01em;text-transform:uppercase}
+section{position:relative;scroll-margin-top:76px}
+.ghost{
+  position:absolute;top:34px;right:0;z-index:0;pointer-events:none;user-select:none;
+  font-family:"Poppins",sans-serif;font-weight:600;text-transform:uppercase;
+  font-size:clamp(110px,15vw,290px);line-height:1;letter-spacing:-.02em;color:var(--ghost);
+  white-space:nowrap;will-change:transform;
+}
+.section-inner{position:relative;z-index:1}
+
+/* ---------- Buttons / circles ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:14px 28px;border-radius:999px;font-size:15.5px;font-weight:500;line-height:1.25;
+  border:1px solid var(--ink);min-height:52px;white-space:nowrap;
+  transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease);
+}
+.btn .arr{display:inline-block;transition:transform .35s var(--ease)}
+.btn:hover .arr{transform:translate(3px,-3px)}
+.btn-dark{background:var(--ink);color:var(--bg)}
+.btn-dark:hover{background:var(--copper);border-color:var(--copper);color:#fff}
+.btn-outline{background:transparent;color:var(--ink)}
+.btn-outline:hover{background:var(--ink);color:var(--bg)}
+.circle-btn{
+  width:48px;height:48px;border-radius:50%;border:1px solid #C9C4BB;
+  display:inline-grid;place-items:center;flex:none;
+  transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease);
+}
+.circle-btn svg{width:19px;height:19px}
+.circle-btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+/* ---------- Header ---------- */
+header{
+  position:fixed;inset:0 0 auto 0;z-index:60;height:76px;
+  background:rgba(244,240,233,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid transparent;transition:border-color .35s;
+}
+header.scrolled{border-bottom-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px;position:relative}
+.logo{font-family:"Poppins",sans-serif;font-size:25px;font-weight:600;letter-spacing:-.02em;padding:8px 0}
+.logo span{color:var(--copper)}
+.nav-links{display:flex;gap:36px;list-style:none;position:absolute;left:50%;transform:translateX(-50%)}
+.nav-links a{font-size:15.5px;font-weight:500;padding:10px 1px;position:relative;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:2px;height:1.5px;width:100%;background:var(--copper);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
+.nav-links a.active{color:var(--copper)}
+.nav .btn{padding:12px 24px;min-height:46px;font-size:15px}
+.burger{display:none;width:48px;height:48px;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger i{display:block;width:24px;height:2px;background:var(--ink);transition:.35s var(--ease)}
+.mobile-menu{
+  position:fixed;inset:0;z-index:55;background:var(--bg);
+  padding:120px var(--gutter) 48px;
+  display:flex;flex-direction:column;
+  opacity:0;visibility:hidden;transform:translateY(-14px);
+  transition:opacity .45s var(--ease),transform .45s var(--ease),visibility .45s;
+}
+body.menu-open .mobile-menu{opacity:1;visibility:visible;transform:none}
+body.menu-open .burger i:nth-child(1){transform:translateY(8px) rotate(45deg)}
+body.menu-open .burger i:nth-child(2){opacity:0}
+body.menu-open .burger i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.mobile-menu a.mlink,.mobile-menu button.mlink{width:100%;
+  font-family:"Poppins",sans-serif;font-size:clamp(38px,10vw,54px);font-weight:600;
+  text-transform:uppercase;line-height:1.25;padding:10px 0;border-bottom:1px solid var(--line);
+}
+.mobile-menu a.mlink:hover,.mobile-menu button.mlink:hover{color:var(--copper)}
+.mobile-menu .mfoot{margin-top:auto;color:var(--muted);font-size:15px}
+
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;padding:124px 0 84px;display:flex;align-items:center}
+.hero-grid{display:grid;grid-template-columns:58fr 42fr;gap:clamp(36px,4vw,76px);align-items:center;width:100%}
+.availability{display:flex;align-items:center;gap:10px;font-size:13.5px;font-weight:500;color:var(--muted);margin-bottom:16px}
+.availability .dot{width:9px;height:9px;border-radius:50%;background:var(--green);flex:none;box-shadow:0 0 0 0 rgba(46,158,91,.45);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,158,91,.45)}70%{box-shadow:0 0 0 9px rgba(46,158,91,0)}100%{box-shadow:0 0 0 0 rgba(46,158,91,0)}}
+.hero .role-eyebrow{color:var(--copper)}
+.hero h1{
+  font-size:clamp(54px,5.4vw,104px);line-height:1.02;letter-spacing:-.015em;
+  text-transform:uppercase;margin:20px 0 26px;
+}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+.hero h1 .line>span{display:block;transform:translateY(112%);animation:lineUp .95s var(--ease) forwards}
+.hero h1 .line:nth-child(1)>span{animation-delay:.08s}
+.hero h1 .line:nth-child(2)>span{animation-delay:.2s}
+.hero h1 .line:nth-child(3)>span{animation-delay:.32s}
+.hero h1 .accent{color:var(--copper)}
+@keyframes lineUp{to{transform:translateY(0)}}
+.fade-up{opacity:0;transform:translateY(26px);animation:fadeUp .9s var(--ease) forwards}
+@keyframes fadeUp{to{opacity:1;transform:none}}
+.hero-sub{font-size:clamp(17px,1.15vw,20px);line-height:1.62;color:var(--muted);max-width:520px;animation-delay:.5s}
+.hero-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:32px 0 24px;animation-delay:.62s}
+.hero-socials{display:flex;gap:12px;animation-delay:.72s}
+.hero-meta{
+  display:grid;grid-template-columns:1.25fr 1.25fr .7fr;gap:28px;
+  border-top:1px solid var(--line);padding-top:22px;margin-top:36px;animation-delay:.82s;
+}
+.hero-meta .eyebrow{font-size:10.5px;margin-bottom:9px}
+.hero-meta p.val{font-family:"Poppins",sans-serif;font-size:clamp(16px,1.05vw,19px);font-weight:500;letter-spacing:-.01em}
+.portrait-zone{position:relative}
+.portrait-frame{overflow:hidden;animation:portraitIn 1.15s var(--ease) .25s both}
+@keyframes portraitIn{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+.portrait{width:100%;aspect-ratio:565/710;object-fit:cover;object-position:top center;transform:scale(1.12);animation:portraitScale 1.4s var(--ease) .25s both;will-change:transform}
+@keyframes portraitScale{to{transform:scale(1)}}
+.float-card{
+  position:absolute;background:var(--white);padding:14px;
+  box-shadow:0 30px 60px rgba(30,25,18,.18),0 6px 18px rgba(30,25,18,.08);
+  opacity:0;animation:cardIn .95s var(--ease) forwards;will-change:transform;
+}
+.float-card .bob{animation:bob 6s ease-in-out infinite}
+.float-card svg{display:block;width:100%;height:auto}
+.float-top{top:36px;right:-34px;width:min(216px,42%);animation-delay:.95s}
+.float-bottom{left:-120px;bottom:-64px;width:min(288px,56%);animation-delay:1.1s}
+.float-bottom .bob{animation-delay:-3s}
+@keyframes cardIn{from{opacity:0;transform:translateY(38px)}to{opacity:1;transform:translateY(0)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* ---------- Section heads ---------- */
+.section-pad{padding:clamp(96px,8.5vw,160px) 0}
+.section-head{display:grid;grid-template-columns:1.5fr .85fr;gap:48px;align-items:end;margin-bottom:52px}
+.section-head .eyebrow{margin-bottom:24px}
+.section-head .lede{font-size:clamp(17px,1.15vw,20px);line-height:1.62;color:var(--muted);padding-bottom:12px;max-width:520px;justify-self:end}
+
+/* ---------- Works (matches reference) ---------- */
+#works{padding:clamp(5rem,11vw,10rem) 0}
+.works-wrap{padding-left:16px;padding-right:16px}
+@media (min-width:768px){.works-wrap{padding-left:24px;padding-right:24px}}
+@media (min-width:1200px){.works-wrap{padding-left:48px;padding-right:48px}}
+.works-head{display:grid;grid-template-columns:1fr;gap:24px;align-items:end;margin-bottom:48px}
+@media (min-width:992px){.works-head{grid-template-columns:2fr 1fr}}
+.works-head .eyebrow{font-size:12px;letter-spacing:.22em;color:#7E786E;margin-bottom:16px}
+.works-head h2{
+  font-family:"Syne",sans-serif;font-weight:700;text-transform:uppercase;
+  font-size:clamp(2.6rem,7.5vw,7rem);line-height:.92;letter-spacing:-.035em;
+}
+.works-head .lede{font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.6;color:#4A4742;max-width:34rem}
+#works .reveal{transform:translateY(40px);transition-duration:1.1s;transition-timing-function:cubic-bezier(.22,.61,.36,1)}
+#works .reveal.in{transform:none}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:48px}
+.filter{
+  display:inline-flex;align-items:center;gap:.55rem;padding:.6rem 1.05rem;
+  border:1px solid rgba(21,20,19,.14);border-radius:999px;background:transparent;
+  font-size:.9rem;line-height:1.6;white-space:nowrap;
+  transition:background-color .4s cubic-bezier(.22,.61,.36,1),color .4s cubic-bezier(.22,.61,.36,1),border-color .4s cubic-bezier(.22,.61,.36,1);
+}
+.filter .count{font-size:.72rem;opacity:.6}
+.filter:hover{border-color:var(--ink)}
+.filter.active{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.works-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
+.work{display:block;width:100%;grid-column:span 12;align-self:start}
+.work.hidden{display:none}
+@media (min-width:768px) and (max-width:991px){
+  .work.md-half{grid-column:span 6}
+}
+@media (min-width:992px){
+  .works-grid{gap:48px}
+  .work.w7{grid-column:span 7}
+  .work.w5{grid-column:span 5}
+  .work.offset{margin-top:48px}
+}
+.work-visual{position:relative;overflow:hidden;display:block;background:#DDD5C7}
+body.clip-works .work-visual{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.76,0,.24,1)}
+body.clip-works .work-visual.in{clip-path:inset(0 0 0% 0)}
+.work.ratio-square .work-visual{aspect-ratio:1}
+.work.ratio-landscape .work-visual{aspect-ratio:4/3}
+.work.ratio-wide .work-visual{aspect-ratio:16/9}
+.work-visual svg.art{display:block;width:100%;height:100%;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
+.work-visual img.art,.work-visual video.art{display:block;width:100%;height:100%;object-fit:contain;background:#F7F5EE;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
+.work-visual video.art{pointer-events:none}
+.work:hover .work-visual svg.art,.work:focus-visible .work-visual svg.art,
+.work:hover .work-visual img.art,.work:focus-visible .work-visual img.art,
+.work:hover .work-visual video.art,.work:focus-visible .work-visual video.art{transform:scale(1.05)}
+.work-overlay{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:rgba(21,20,19,.28);opacity:0;pointer-events:none;
+  transition:opacity .5s cubic-bezier(.22,.61,.36,1);
+}
+.work:hover .work-overlay,.work:focus-visible .work-overlay{opacity:1}
+.work-cta{
+  display:inline-flex;align-items:center;gap:.5rem;background:var(--bg);color:var(--ink);
+  padding:.75rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:500;line-height:1.6;
+  transform:translateY(14px);transition:transform .5s cubic-bezier(.22,.61,.36,1);
+}
+.work:hover .work-cta,.work:focus-visible .work-cta{transform:translateY(0)}
+.work-info{
+  display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;
+  border-top:1px solid rgba(21,20,19,.14);margin-top:16px;padding-top:16px;
+}
+.work-info .cat{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#7E786E}
+.work-info h3{
+  width:100%;order:2;font-family:"Syne",sans-serif;font-weight:500;letter-spacing:-.02em;line-height:.98;
+  font-size:clamp(1.2rem,2vw,1.7rem);margin-top:4px;transition:color .4s cubic-bezier(.22,.61,.36,1);
+}
+.work-info .year{order:3;font-size:.85rem;color:#7E786E}
+.work:hover .work-info h3,.work:focus-visible .work-info h3{color:var(--copper)}
+.works-empty{display:none;margin-top:24px;color:#7E786E}
+@media (max-width:575px){
+  .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+}
+
+/* ---------- About ---------- */
+#about{padding-top:clamp(96px,7vw,140px)}
+.about-grid{display:grid;grid-template-columns:42fr 58fr;gap:clamp(56px,9vw,180px);align-items:start}
+.about-portrait-wrap{margin-top:clamp(72px,6.2vw,120px)}
+.about-portrait{width:100%;aspect-ratio:.72;object-fit:cover;object-position:top center;border-radius:0}
+.about-copy .eyebrow{font-size:13px;letter-spacing:.24em;color:#8A8578;margin-bottom:0}
+.about-copy .eyebrow b{color:#8A8578}
+.about-copy h2{
+  font-size:clamp(72px,6.9vw,134px);text-transform:uppercase;
+  line-height:1.04;letter-spacing:-.01em;margin-top:30px;
+}
+.about-copy>p{
+  font-size:clamp(19px,1.35vw,26px);line-height:1.55;color:#57524B;
+  margin-top:28px;max-width:580px;
+}
+.about-copy>p:first-of-type{margin-top:48px}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:32px;
+  margin-top:64px;border-top:1px solid var(--line);padding-top:46px;
+}
+.stat .num{font-family:"Poppins",sans-serif;font-size:clamp(44px,3.4vw,66px);font-weight:600;letter-spacing:-.02em;line-height:1}
+.stat p{color:var(--muted);font-size:16px;margin-top:12px;line-height:1.45}
+.expertise{margin-top:58px}
+.expertise ul{list-style:none}
+.expertise li{
+  display:flex;gap:18px;align-items:center;padding:26px 2px;
+  border-bottom:1px solid var(--line);
+  font-size:clamp(17px,1.05vw,20px);font-weight:500;line-height:1.35;
+  transition:color .35s var(--ease);
+}
+.expertise li:hover{color:var(--copper)}
+.expertise li svg{
+  width:22px;height:22px;flex:none;stroke:var(--copper);fill:none;
+  stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
+}
+
+/* ---------- Experience (matches reference) ---------- */
+#experience{padding:clamp(80px,11vw,160px) 0}
+.exp-wrap{padding-left:16px;padding-right:16px}
+@media (min-width:768px){.exp-wrap{padding-left:24px;padding-right:24px}}
+@media (min-width:1200px){.exp-wrap{padding-left:48px;padding-right:48px}}
+.exp-grid{display:grid;grid-template-columns:repeat(12,1fr)}
+.exp-head{grid-column:1/5;padding-right:24px}
+.exp-head-inner{position:sticky;top:120px}
+.exp-head .eyebrow{font-size:12px;letter-spacing:.22em;color:#7E786E;margin-bottom:16px}
+.exp-head h2{
+  font-family:"Syne",sans-serif;font-weight:700;text-transform:uppercase;white-space:nowrap;
+  font-size:clamp(41.6px,7.5vw,112px);line-height:.92;letter-spacing:-.035em;
+  position:relative;z-index:2;pointer-events:none;
+}
+.exp-head .lede{color:#4A4742;font-size:clamp(16.8px,1.4vw,20.8px);line-height:1.6;margin-top:24px;max-width:544px}
+.timeline-wrap{grid-column:6/13;padding-left:24px}
+.timeline{border-left:1px solid rgba(21,20,19,.14);margin:0;padding-left:36px;list-style:none;position:relative}
+.exp{position:relative;padding-bottom:56px}
+.exp:last-child{padding-bottom:0}
+.exp::before{
+  content:"";position:absolute;top:8.8px;left:calc(-36px - 6px);
+  width:11px;height:11px;border-radius:50%;
+  border:1.5px solid var(--copper);background:var(--bg);
+}
+.exp.is-current::before{background:var(--copper)}
+.exp .date{font-size:13.6px;letter-spacing:.05em;color:#7E786E;line-height:1.6;margin-bottom:8px}
+.exp h3{
+  font-family:"Syne",sans-serif;font-weight:700;letter-spacing:-.02em;line-height:.98;
+  font-size:clamp(25.6px,3vw,38.4px);margin-bottom:4px;
+}
+.exp .role{font-size:16px;font-weight:500;color:var(--copper);line-height:1.6;margin-bottom:12px}
+.exp p.desc{color:#4A4742;font-size:clamp(16.8px,1.4vw,20.8px);line-height:1.6;max-width:544px}
+#experience .reveal{transform:translateY(40px);transition-duration:1.1s}
+#experience .exp.reveal{transform:translateY(36px);transition-duration:1s}
+#experience .reveal.in{transform:none}
+@media (max-width:991px){
+  .exp-grid{grid-template-columns:1fr;row-gap:48px}
+  .exp-head,.timeline-wrap{grid-column:1/-1;padding-left:0;padding-right:0}
+}
+
+/* ---------- Tools ---------- */
+.tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.tool{
+  border-right:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:38px 34px 34px;background:transparent;
+  transition:transform .4s var(--ease),border-color .4s var(--ease),background .4s var(--ease);
+}
+.tool:hover{transform:translateY(-4px);background:rgba(255,255,255,.45);box-shadow:0 16px 34px rgba(30,25,18,.07)}
+.tool svg{width:34px;height:34px;stroke:var(--copper);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tool h3{font-size:21px;font-weight:500;margin:20px 0 8px;letter-spacing:-.01em}
+.tool p{color:var(--muted);font-size:15px;line-height:1.6}
+
+/* ---------- Education ---------- */
+.edu-rows{border-top:1px solid var(--line)}
+.edu-row{
+  display:grid;grid-template-columns:1fr auto;gap:12px 40px;align-items:baseline;
+  padding:34px 0;border-bottom:1px solid var(--line);
+}
+.edu-row h3{font-size:clamp(22px,1.9vw,32px);font-weight:500;letter-spacing:-.015em;line-height:1.25}
+.edu-row .where{color:var(--muted);font-size:16.5px;margin-top:7px}
+.edu-row .when{font-family:"Poppins",sans-serif;font-size:17px;font-weight:500;color:var(--copper);white-space:nowrap}
+.edu-label{margin:56px 0 22px}
+
+/* ---------- Contact / footer ---------- */
+.contact h2{font-size:clamp(52px,6.2vw,118px)}
+.contact h2 em{font-style:normal;color:var(--copper)}
+.contact-lede{font-size:clamp(17px,1.2vw,21px);line-height:1.62;color:var(--muted);max-width:600px;margin:32px 0 42px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.contact-rows{border-top:1px solid var(--line);margin-top:76px}
+.contact-row{display:grid;grid-template-columns:190px 1fr auto;align-items:center;gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.contact-row .eyebrow{font-size:11px}
+.contact-row a.big-link,.contact-row .big-val{font-family:"Poppins",sans-serif;font-size:clamp(20px,2.3vw,34px);font-weight:500;letter-spacing:-.02em;word-break:break-all;padding:4px 0}
+.contact-row a.big-link{background-image:linear-gradient(var(--copper),var(--copper));background-repeat:no-repeat;background-size:0% 2px;background-position:0 100%;transition:background-size .5s var(--ease),color .35s;width:fit-content;max-width:100%}
+.contact-row a.big-link:hover{background-size:100% 2px;color:var(--copper)}
+.copy-btn{border:1px solid #C9C4BB;border-radius:999px;padding:11px 22px;font-size:14px;font-weight:500;min-height:45px;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
+.copy-btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.contact-socials{display:flex;gap:12px;margin-top:44px}
+footer{padding:0 0 calc(38px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justify-content:space-between;color:var(--muted);font-size:14.5px;border-top:1px solid var(--line);padding-top:34px}
+.foot .logo{color:var(--ink);font-size:22px}
+.foot a.top{padding:10px 2px;font-weight:500;color:var(--ink)}
+.foot a.top:hover{color:var(--copper)}
+
+/* ---------- Back to top ---------- */
+.backtop{
+  position:fixed;right:26px;z-index:58;width:52px;height:52px;border-radius:50%;
+  background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:19px;
+  bottom:calc(26px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  opacity:0;visibility:hidden;transform:translateY(14px);
+  transition:opacity .4s var(--ease),transform .4s var(--ease),visibility .4s,background .35s;
+  box-shadow:0 16px 34px rgba(30,25,18,.2);
+}
+.backtop.show{opacity:1;visibility:visible;transform:none}
+.backtop:hover{background:var(--copper)}
+
+/* ---------- Project dialog (matches reference) ---------- */
+.dialog{
+  position:fixed;inset:0;z-index:1060;background:var(--bg);overflow-y:auto;
+  overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+  visibility:hidden;
+}
+.dialog.open{visibility:visible}
+.dialog-panel{padding:48px 16px;transform:translateY(30px);opacity:0;transition:transform .7s cubic-bezier(.22,.61,.36,1),opacity .7s cubic-bezier(.22,.61,.36,1)}
+.dialog.open .dialog-panel{transform:none;opacity:1}
+@media (min-width:768px){.dialog-panel{padding-left:24px;padding-right:24px}}
+@media (min-width:1200px){.dialog-panel{padding-left:48px;padding-right:48px}}
+.dialog-grid{display:grid;grid-template-columns:1fr;gap:48px;padding-top:64px;align-items:start}
+@media (min-width:992px){
+  .dialog-grid{grid-template-columns:2fr 1fr}
+  .dialog-info{position:sticky;top:96px;padding-top:8px}
+}
+.dialog-media{display:grid;gap:24px}
+.dialog-media .frame{overflow:hidden;background:#fff}
+.dialog-media .frame svg,.dialog-media .frame img,.dialog-media .frame video{display:block;width:100%;height:auto}
+.dialog-info .subtitle{font-size:1rem;font-weight:500;color:var(--copper);line-height:1.6;margin:-12px 0 20px}
+.dialog-points{list-style:none;margin:0 0 28px;border-top:1px solid rgba(21,20,19,.14)}
+.dialog-points li{padding:12px 2px;border-bottom:1px solid rgba(21,20,19,.14);font-size:1rem;line-height:1.55;color:#4A4742}
+.dialog-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.dialog-github{
+  display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:999px;
+  background:transparent;color:var(--ink);border:1px solid var(--ink);
+  font-size:.95rem;font-weight:500;line-height:1;
+  transition:background-color .4s cubic-bezier(.22,.61,.36,1),color .4s cubic-bezier(.22,.61,.36,1),transform .4s cubic-bezier(.22,.61,.36,1);
+}
+.dialog-github:hover{background:var(--ink);color:var(--bg);transform:translateY(-2px)}
+.dialog-github[hidden]{display:none}
+.dialog-info .cat{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#7E786E;margin-bottom:16px}
+.dialog-info h3{
+  font-family:"Syne",sans-serif;font-weight:700;letter-spacing:-.03em;line-height:.95;
+  font-size:clamp(2rem,3.4vw,3.6rem);margin-bottom:24px;overflow-wrap:break-word;
+}
+.dialog-info .desc{font-size:clamp(1.05rem,1.4vw,1.3rem);line-height:1.6;color:#4A4742;max-width:34rem;margin-bottom:24px}
+.dialog-info .tools-label{font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:#7E786E;margin-bottom:8px}
+.tool-chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:48px}
+.tool-chips li{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.45rem .9rem;
+  border:1px solid rgba(21,20,19,.14);border-radius:999px;font-size:.88rem;line-height:1.6;
+}
+.dialog-discuss{
+  display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.6rem;border-radius:999px;
+  background:var(--ink);color:var(--bg);border:1px solid var(--ink);
+  font-size:.95rem;font-weight:500;line-height:1;
+  transition:background-color .4s cubic-bezier(.22,.61,.36,1),color .4s cubic-bezier(.22,.61,.36,1),border-color .4s cubic-bezier(.22,.61,.36,1),transform .4s cubic-bezier(.22,.61,.36,1);
+}
+.dialog-discuss:hover{background:var(--copper);border-color:var(--copper);color:#fff;transform:translateY(-2px)}
+.dialog-nav{
+  display:flex;justify-content:space-between;gap:16px;
+  border-top:1px solid rgba(21,20,19,.14);margin-top:48px;padding-top:24px;
+}
+.dialog-nav button{
+  display:flex;align-items:center;gap:8px;font-size:16px;line-height:1.6;padding:4px 0;
+  transition:color .4s cubic-bezier(.22,.61,.36,1);
+}
+.dialog-nav button:hover{color:var(--copper)}
+.dialog-nav .next{text-align:right}
+.dialog-close{
+  position:fixed;top:16px;right:16px;z-index:1061;width:48px;height:48px;border-radius:50%;
+  border:1px solid var(--ink);background:var(--bg);color:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;font-size:20px;line-height:1;
+  transition:background-color .4s cubic-bezier(.22,.61,.36,1),color .4s cubic-bezier(.22,.61,.36,1);
+}
+.dialog-close:hover{background:var(--ink);color:var(--bg)}
+
+
+/* ---------- Client enquiry popup ---------- */
+.enquiry-backdrop{
+  position:fixed;inset:0;z-index:1070;display:flex;overflow-y:auto;overscroll-behavior:contain;
+  padding:20px 16px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  background:rgba(21,20,19,.56);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  opacity:0;visibility:hidden;transition:opacity .35s var(--ease),visibility .35s;
+}
+.enquiry-backdrop[hidden]{display:none}
+.enquiry-backdrop.open{opacity:1;visibility:visible}
+.enquiry-panel{
+  position:relative;margin:auto;width:100%;max-width:660px;background:#FBF8F1;color:var(--ink);
+  border:1px solid var(--line);border-radius:22px;outline:none;
+  padding:clamp(28px,4.5vw,46px);
+  box-shadow:0 40px 90px rgba(21,20,19,.35),0 8px 24px rgba(21,20,19,.18);
+  transform:translateY(22px) scale(.985);transition:transform .45s var(--ease);
+}
+.enquiry-backdrop.open .enquiry-panel{transform:none}
+.enquiry-close{
+  position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid #C9C4BB;background:transparent;color:var(--ink);
+  display:inline-flex;align-items:center;justify-content:center;font-size:20px;line-height:1;
+  transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease);
+}
+.enquiry-close:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.enquiry-close:disabled{opacity:.45;cursor:default}
+.enquiry-panel .eyebrow{color:var(--copper);margin-bottom:14px}
+.enquiry-panel h3{
+  font-family:"Syne",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.03em;
+  font-size:clamp(34px,5vw,52px);line-height:.95;margin-bottom:14px;padding-right:52px;
+}
+.enquiry-panel h3 em{font-style:normal;color:var(--copper)}
+.enquiry-lede{color:var(--muted);font-size:16.5px;line-height:1.6;max-width:480px;margin-bottom:30px}
+.enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.enquiry-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.enquiry-field.full{grid-column:1/-1}
+.enquiry-field label{font-size:13.5px;font-weight:600;letter-spacing:.01em}
+.enquiry-field label .req{color:var(--copper)}
+.enquiry-field label .opt{color:var(--muted);font-weight:500}
+.enquiry-field input,.enquiry-field select,.enquiry-field textarea{
+  width:100%;font:inherit;font-size:16px;line-height:1.45;color:var(--ink);
+  background:var(--white);border:1px solid #C9C4BB;border-radius:12px;
+  padding:13px 16px;min-height:52px;appearance:none;-webkit-appearance:none;
+  transition:border-color .25s var(--ease),box-shadow .25s var(--ease);
+}
+.enquiry-field textarea{min-height:128px;resize:vertical}
+.enquiry-field select{
+  padding-right:44px;cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%238A5A3B' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 16px center;
+}
+.enquiry-field input::placeholder,.enquiry-field textarea::placeholder{color:#A39C91}
+.enquiry-field input:focus,.enquiry-field select:focus,.enquiry-field textarea:focus{
+  outline:none;border-color:var(--copper);box-shadow:0 0 0 3px rgba(138,90,59,.18);
+}
+.enquiry-field [aria-invalid="true"]{border-color:#B42318}
+.enquiry-field [aria-invalid="true"]:focus{box-shadow:0 0 0 3px rgba(180,35,24,.16)}
+.field-error{display:none;font-size:13.5px;line-height:1.45;color:#B42318}
+.field-error.show{display:block}
+.enquiry-honey{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0;pointer-events:none}
+.enquiry-status{
+  grid-column:1/-1;display:none;border-radius:12px;padding:15px 18px;
+  font-size:15px;line-height:1.55;
+}
+.enquiry-status.show{display:block}
+.enquiry-status.error{background:#FDF0EE;border:1px solid #EFC4BE;color:#7A271A}
+.enquiry-status a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.enquiry-status a:hover{color:var(--copper)}
+.enquiry-submit{grid-column:1/-1;justify-content:center;width:100%;min-height:56px;font-size:16px;margin-top:2px}
+.enquiry-submit:disabled{opacity:.65;cursor:wait}
+.enquiry-submit .spinner{
+  width:17px;height:17px;border-radius:50%;flex:none;
+  border:2px solid rgba(244,240,233,.35);border-top-color:var(--bg);
+  animation:enquirySpin .7s linear infinite;
+}
+@keyframes enquirySpin{to{transform:rotate(360deg)}}
+.enquiry-alt{grid-column:1/-1;text-align:center;color:var(--muted);font-size:14.5px}
+.enquiry-alt a{font-weight:600;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.enquiry-alt a:hover{color:var(--copper)}
+.enquiry-success{text-align:left;padding:8px 0 4px}
+.enquiry-success[hidden],.enquiry-form[hidden]{display:none}
+.enquiry-success .tick{
+  width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--bg);
+  display:grid;place-items:center;margin-bottom:24px;
+}
+.enquiry-success .tick svg{width:28px;height:28px}
+.enquiry-success h4{
+  font-family:"Syne",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:-.02em;
+  font-size:clamp(28px,4vw,40px);line-height:1;margin-bottom:14px;
+}
+.enquiry-success p{color:var(--muted);font-size:16.5px;line-height:1.62;max-width:460px;margin-bottom:30px}
+@media (max-width:600px){
+  .enquiry-backdrop{padding:12px 10px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .enquiry-panel{border-radius:18px;padding:28px 20px 24px}
+  .enquiry-form{grid-template-columns:1fr;gap:16px}
+  .enquiry-close{top:14px;right:14px}
+}
+
+/* ---------- Reveal ---------- */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .85s var(--ease),transform .85s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .nav-links{display:none}
+  .nav .btn{display:none}
+  .burger{display:flex}
+  .hero{padding-top:126px}
+  .hero-grid{grid-template-columns:1fr;gap:64px}
+  .portrait-zone{max-width:580px}
+  .float-bottom{left:-16px}
+  .float-top{right:-12px}
+  .section-head{grid-template-columns:1fr;gap:24px}
+  .section-head .lede{justify-self:start;padding-bottom:0}
+  .about-grid{grid-template-columns:1fr}
+  .about-portrait-wrap{margin-top:0}
+  .about-portrait{max-width:540px}
+  .tools-grid{grid-template-columns:1fr 1fr}
+  .dialog-grid{grid-template-columns:1fr;padding-top:96px}
+  .dialog-info{position:static;order:-1}
+}
+@media (max-width:760px){
+  .hero-meta{grid-template-columns:1fr 1fr}
+  .hero-meta div:last-child{grid-column:span 2}
+  .float-top{width:168px;top:16px;right:8px;padding:10px}
+  .float-bottom{width:216px;bottom:-36px;left:8px;padding:10px}
+  .portrait-zone{margin-bottom:48px}
+  .about-copy h2{font-size:15.5vw;margin-top:24px}
+  .about-copy>p{font-size:19px}
+  .about-copy>p:first-of-type{margin-top:36px}
+  .stats{gap:18px;margin-top:48px;padding-top:36px}
+  .stat .num{font-size:38px}
+  .stat p{font-size:14px}
+  .expertise{margin-top:44px}
+  .expertise li{padding:20px 2px;font-size:16.5px;gap:14px}
+  .contact-row{grid-template-columns:1fr;gap:10px;padding:24px 0}
+  .contact-row .copy-btn{justify-self:start}
+  .edu-row{grid-template-columns:1fr}
+  .tools-grid{grid-template-columns:1fr}
+  .ghost{font-size:96px}
+}
+@media print{.reveal,.fade-up{opacity:1!important;transform:none!important}header,.backtop{display:none!important}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .reveal,.fade-up{opacity:1;transform:none}
+  .hero h1 .line>span{transform:none}
+  .portrait{transform:none}
+  .float-card{opacity:1}
+  .float-card .bob{animation:none}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#home">Axsh<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home" data-spy="home" class="active">Home</a></li>
+        <li><a href="#works" data-spy="works">Works</a></li>
+        <li><a href="#about" data-spy="about">About</a></li>
+        <li><a href="#experience" data-spy="experience">Experience</a></li>
+        <li><a href="#contact" data-spy="contact">Contact</a></li>
+      </ul>
+      <button class="btn btn-dark" type="button" data-enquiry-open>Let&rsquo;s Talk <span class="arr">&#8599;</span></button>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    </nav>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true" inert>
+  <a class="mlink" href="#home">Home</a>
+  <a class="mlink" href="#works">Works</a>
+  <a class="mlink" href="#about">About</a>
+  <a class="mlink" href="#experience">Experience</a>
+  <a class="mlink" href="#contact">Contact</a>
+  <button class="mlink" type="button" data-enquiry-open>Let&rsquo;s Talk &#8599;</button>
+  <p class="mfoot">Axsh Shreshtha &middot; Head of AI | AI Automation Specialist<br>Dubai, UAE &middot; axshshre.03@gmail.com</p>
+</div>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="wrap" style="width:100%">
+    <div class="hero-grid">
+      <div>
+        <p class="availability fade-up" style="animation-delay:.35s"><span class="dot"></span>Available for new projects</p>
+        <p class="eyebrow role-eyebrow fade-up" style="animation-delay:.42s"><span style="white-space:nowrap">Head of AI</span> &middot; <span style="white-space:nowrap">AI Automation Specialist</span> &middot; <span style="white-space:nowrap">3+ Years</span></p>
+        <h1>
+          <span class="line"><span>Building</span></span>
+          <span class="line"><span>Intelligent</span></span>
+          <span class="line"><span class="accent">Systems.</span></span>
+        </h1>
+        <p class="hero-sub fade-up">Turning complex business processes into intelligent, scalable systems &mdash; LLM applications, AI agents and automation workflows that cut manual effort and accelerate decision-making.</p>
+        <div class="hero-cta fade-up">
+          <a class="btn btn-dark" href="#works">Explore My Work <span class="arr">&#8600;</span></a>
+          <a class="btn btn-outline" href="assets/resume.pdf" download>Download Resume <span class="arr">&#8595;</span></a>
+        </div>
+        <div class="hero-socials fade-up">
+          <a class="circle-btn" href="mailto:axshshre.03@gmail.com" aria-label="Email Axsh">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          </a>
+          <a class="circle-btn" href="tel:+971529963778" aria-label="Call Axsh">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <button class="circle-btn copy-email" type="button" aria-label="Copy email address">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          </button>
+        </div>
+        <div class="hero-meta fade-up">
+          <div>
+            <p class="eyebrow">Specialist</p>
+            <p class="val">Axsh Shreshtha</p>
+          </div>
+          <div>
+            <p class="eyebrow">Role</p>
+            <p class="val">Head of AI | AI Automation Specialist</p>
+          </div>
+          <div>
+            <p class="eyebrow">Experience</p>
+            <p class="val">3+ Years</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait-zone" id="portraitZone">
+        <div class="portrait-frame">
+          <img class="portrait" id="heroPortrait" src="assets/asset-7d735128234f.jpg" alt="Portrait of Axsh Shreshtha, Head of AI and AI Automation Specialist">
+        </div>
+        <div class="float-card float-top" data-parallax="0.05" aria-hidden="true">
+          <div class="bob">
+            <svg viewBox="0 0 400 400" role="img" aria-label="KPI dashboard visual">
+              <rect width="400" height="400" fill="#151413"/>
+              <rect x="36" y="40" width="150" height="104" fill="#26231E"/>
+              <rect x="56" y="62" width="72" height="10" rx="5" fill="#6E6860"/>
+              <text x="56" y="124" font-family="Poppins,sans-serif" font-size="42" font-weight="600" fill="#F4F0E9">50%</text>
+              <rect x="214" y="40" width="150" height="104" fill="#26231E"/>
+              <rect x="234" y="62" width="72" height="10" rx="5" fill="#6E6860"/>
+              <text x="234" y="124" font-family="Poppins,sans-serif" font-size="42" font-weight="600" fill="#E0A878">3&#215;</text>
+              <rect x="36" y="172" width="328" height="188" fill="#26231E"/>
+              <rect x="70" y="292" width="30" height="44" fill="#4A463F"/>
+              <rect x="124" y="268" width="30" height="68" fill="#4A463F"/>
+              <rect x="178" y="278" width="30" height="58" fill="#8A5A3B"/>
+              <rect x="232" y="238" width="30" height="98" fill="#DDD9D3"/>
+              <rect x="286" y="212" width="30" height="124" fill="#E0A878"/>
+            </svg>
+          </div>
+        </div>
+        <div class="float-card float-bottom" data-parallax="-0.07" aria-hidden="true">
+          <div class="bob">
+            <svg viewBox="0 0 480 420" role="img" aria-label="AI assistant chat visual">
+              <rect width="480" height="420" fill="#F4F0E9"/>
+              <circle cx="52" cy="52" r="8" fill="#8A5A3B"/><circle cx="80" cy="52" r="8" fill="#DDD9D3"/><circle cx="108" cy="52" r="8" fill="#DDD9D3"/>
+              <rect x="40" y="92" width="268" height="66" rx="16" fill="#FFFFFF"/>
+              <rect x="64" y="114" width="196" height="11" rx="5.5" fill="#6E6860"/>
+              <rect x="64" y="135" width="128" height="11" rx="5.5" fill="#C9C4BB"/>
+              <rect x="172" y="184" width="268" height="92" rx="16" fill="#151413"/>
+              <rect x="196" y="208" width="204" height="11" rx="5.5" fill="#F4F0E9"/>
+              <rect x="196" y="230" width="158" height="11" rx="5.5" fill="#8A8578"/>
+              <rect x="196" y="252" width="96" height="11" rx="5.5" fill="#E0A878"/>
+              <rect x="40" y="330" width="400" height="46" rx="23" fill="#FFFFFF" stroke="#DDD9D3" stroke-width="2"/>
+              <circle cx="404" cy="353" r="15" fill="#8A5A3B"/>
+              <path d="M398 353h12M405 347l6 6-6 6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WORKS ================= -->
+<section id="works" aria-labelledby="works-title">
+  <div class="works-wrap">
+    <div class="works-head">
+      <div>
+        <p class="eyebrow reveal">01 &middot; Selected Works</p>
+        <h2 id="works-title" class="reveal">Selected<br>Works</h2>
+      </div>
+      <p class="lede reveal">From LLM-powered assistants and RAG systems to automation, analytics and full-stack websites, one goal: less manual work, faster decisions. Filter by category, then open a project to view it in full.</p>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects by category" id="filters"></div>
+
+    <div class="works-grid" id="worksGrid">
+
+      <button class="work ratio-wide" data-cat="ai" data-project="savoirsocial">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-dbcf8d9aa0a2.png" alt="Savoir Social Studio at social.savoirproperties.com — connect channels such as LinkedIn, Instagram, Facebook Page, YouTube, Threads, TikTok, Pinterest and Discord, with a mobile sign-up screen offering Google and Microsoft; workflow: connect channels, plan the week, track performance" loading="lazy" style="background:#F6F1E7">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>Savoir Social Studio &mdash; AI-Powered Social Media Automation</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="savoirassistant">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-1a80a83234c6.png" alt="Savoir Assistant real estate chatbot for Savoir Priv&eacute; Properties &mdash; explore Dubai homes, estimate rental yields and contact an agent in one conversation, with demo property listing cards showing price, beds, baths, size, developer and yield badge; workflow: Search, Calculator, Enquiry" loading="lazy" style="background:#07141a">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>Savoir Assistant &mdash; Real Estate Chatbot</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="assistant">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-21bb5f037214.png" alt="LLM-Powered Enterprise AI Assistant poster, developed by Axsh Shreshtha &mdash; &ldquo;Ask your business data&rdquo;: 01 Ask in plain language, 02 n8n + OpenAI route it, 03 Live business data fetched through secure REST APIs, 04 Instant answer with charts and tables in the chat; demo chat asking &ldquo;Which regions grew fastest this quarter?&rdquo; answered with a bar chart and region growth table on illustrative demo data; 70% fewer ad-hoc requests, ~20h saved per week" loading="lazy" style="background:#151413">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2025</span><h3>LLM-Powered Enterprise AI Assistant</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="aiframes">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-49bbbc9e942b.png" alt="AI Frames desktop preview — AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, with automated desktop setup, a model library and an OpenAI assistant" loading="lazy" style="background:#07070d">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>AI Frames &mdash; AI Image &amp; Video Generation Studio</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-landscape" data-cat="ai" data-project="rag">
+        <span class="work-visual">
+          <video class="art" src="assets/asset-c82c85e3832b.mp4" poster="assets/asset-b7100bab5512.png" width="1320" height="990" autoplay muted loop playsinline preload="auto" aria-label="RAG Document Intelligence System prototype video &mdash; Document Intelligence with 38 pages indexed from The Acres.pdf: asking &ldquo;Which villas have a shaded terrace?&rdquo; returns a grounded answer with citations to Page 25 and Page 27, highlighted source passages in the interactive PDF viewer, and source cards that jump to the cited page" style="background:#EFE6D8"></video>
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2025</span><h3>RAG Document Intelligence System</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="otminvoice">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-4a2591d0f4c3.png" alt="OTM AI Invoice Preprocessor, developed by Axsh Shreshtha &mdash; Dubai to Mumbai freight invoice review on sample data: the source tax invoice beside review &amp; correct fields with AI auto-fill for missing fields, VAT and total highlighted; workflow: Dashboard, PDF upload, Validation, OTM JSON, Human review" loading="lazy" style="background:#081c3a">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>AI-Powered Invoice Processing &amp; OTM Automation</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-landscape" data-cat="ai" data-project="pipeline">
+        <span class="work-visual">
+          <svg class="art" viewBox="0 0 800 564" preserveAspectRatio="xMidYMid slice" role="img" aria-label="CRM automation pipeline">
+            <rect width="800" height="564" fill="#FFFFFF"/>
+            <path d="M240 150 H400 Q450 150 450 200 V232" fill="none" stroke="#C9C4BB" stroke-width="4" stroke-dasharray="9 10"/>
+            <path d="M240 414 H400 Q450 414 450 364 V332" fill="none" stroke="#C9C4BB" stroke-width="4" stroke-dasharray="9 10"/>
+            <path d="M560 282 H648" fill="none" stroke="#C9C4BB" stroke-width="4" stroke-dasharray="9 10"/>
+            <rect x="56" y="96" width="210" height="108" fill="#151413"/>
+            <text x="161" y="160" text-anchor="middle" font-family="Poppins,sans-serif" font-size="30" font-weight="500" fill="#F4F0E9">Salesforce</text>
+            <rect x="56" y="360" width="210" height="108" fill="#F4F0E9" stroke="#151413" stroke-width="3"/>
+            <text x="161" y="424" text-anchor="middle" font-family="Poppins,sans-serif" font-size="30" font-weight="500" fill="#151413">Bitrix24</text>
+            <circle cx="505" cy="282" r="76" fill="#8A5A3B"/>
+            <text x="505" y="299" text-anchor="middle" font-family="Poppins,sans-serif" font-size="40" font-weight="600" fill="#FFFFFF">n8n</text>
+            <rect x="648" y="196" width="96" height="172" fill="#EAE3D6"/>
+            <rect x="668" y="300" width="16" height="48" fill="#151413"/>
+            <rect x="692" y="272" width="16" height="76" fill="#8A5A3B"/>
+            <rect x="716" y="240" width="16" height="108" fill="#151413"/>
+          </svg>
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2025</span><h3>Automated CRM-to-Reporting Pipeline</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="ninebnb">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-a00f26245c4b.png" alt="9BNB Content Studio — AI content automation workflow: import the listing, select a local topic, draft and fact-check, then review in Content Studio, with a demo 9BNB Journal article" loading="lazy">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>AI Content Intelligence &amp; Automation Platform</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="ai" data-project="savoirseo">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-fae8d5b06e40.png" alt="Savoir SEO — SEO audits and AI-assisted fixes: audit a website, prepare a fix on a separate Git branch, then verify the changes, with a local test showing 18 failed metadata checks reduced to 0" loading="lazy" style="background:#0d0d0c">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">AI &amp; Automation</span><span class="year">2026</span><h3>Savoir SEO &ndash; AI-Powered SEO Audit &amp; Optimization Platform</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-landscape" data-cat="data" data-project="savagentsai">
+        <span class="work-visual">
+          <video class="art" src="assets/asset-52ddf7ecee88.mp4" poster="assets/asset-b95988d0c176.png" width="1280" height="872" autoplay muted loop playsinline preload="auto" aria-label="Sav Agents AI CRM analytics copilot video, Portfolio Demo data &mdash; asking &ldquo;Show my hot leads and tell me which ones I should prioritize today and why&rdquo; returns AI Lead Intelligence for all active CRM leads, with open leads, follow-ups needed, contact and budget coverage, an AI data-quality score, source breakdown for Property Finder, UK Call Centre and Bayut, and scored lead cards with next actions" style="background:#F6F1E7"></video>
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Data &amp; Analytics</span><span class="year">2026</span><h3>AI-Powered Real Estate Analytics</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-landscape" data-cat="web" data-project="website">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-6d70eab42671.png" alt="Savoir Priv&eacute; Properties website preview at savoirproperties.com, frontend by Axsh Shreshtha &mdash; &ldquo;Every life has its address. Find yours.&rdquo; over a luxury living room, with Buy, Rent, Off Plan, Global Projects, Savoir&rsquo;s Collection, About and List Your Property navigation, property search, and a mobile Savoir&rsquo;s Collection view; sections: 01 Homepage, 02 Property filters, 03 Savoir&rsquo;s Collection, 04 Global network" loading="lazy" style="background:#171310">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Web Development</span><span class="year">2025</span><h3>Savoir Priv&eacute; Properties Website</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="web" data-project="savoirmayfair">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-e41509fb8b61.jpg" alt="Savoir &times; Mayfair real estate website at mayfair.savoirproperties.com, developed by Axsh Shreshtha &mdash; &ldquo;Your home in Dubai. A welcome in London.&rdquo; with live London and Dubai clocks, Book a Consultation and View Residences actions, and a mobile view with London and Dubai office cards; sections: 01 Welcome, 02 The partnership, 03 Dubai residences, 04 Private consultation" loading="lazy" style="background:#171310">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Web Development</span><span class="year">2026</span><h3>Savoir &times; Mayfair</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="web" data-project="triplink">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-6037883882e4.png" alt="Triplink Tours travel website and CMS at axsh-py.github.io/Triplinkwebsite, developed by Axsh Shreshtha &mdash; featured destination Leh Ladakh, &ldquo;The Land of High Passes&rdquo;, with Kashmir Valley, Spiti Valley, Meghalaya and Rajasthan destination cards, Book Your Adventure, Explore Now and Get Details actions, and a mobile Dubai trip card with duration, seats, price and Enquire Now; sections: 01 Destinations, 02 Trip filters, 03 Itinerary, 04 Enquiry form, 05 Admin panel" loading="lazy" style="background:#0a1f3d">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Web Development</span><span class="year">2026</span><h3>Triplink Tours</h3>
+        </span>
+      </button>
+
+      <button class="work ratio-wide" data-cat="web" data-project="hellotangi">
+        <span class="work-visual">
+          <video class="art" src="assets/asset-81ad7f6001c3.mp4" poster="assets/asset-9b38370e20f1.png" width="1440" height="900" autoplay muted loop playsinline preload="auto" aria-label="Hello Tangi creative agency website video at axsh-py.github.io/Hellotangi, developed by Axsh Shreshtha &mdash; animated HELLO tangi typography on a black hero with Services, Approach, Industries, Insights, Why Us and Contact navigation, beside a mobile luxury fashion brand case study showing +320% revenue growth, 2.5M+ reach and 8.5x ROAS; sections: 01 Brand intro, 02 Approach, 03 Kinetic typography, 04 Case studies, 05 Booking form" style="background:#1a0f0a"></video>
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Web Development</span><span class="year">2026</span><h3>Hello Tangi &ndash; Interactive Digital Marketing Website</h3>
+        </span>
+      </button>
+
+
+      <button class="work ratio-wide" data-cat="data" data-project="dashboards">
+        <span class="work-visual">
+          <img class="art" src="assets/asset-ae0a948c0769.png" alt="Executive KPI Dashboards poster &mdash; manager Team Performance dashboard, Portfolio Demo data, answering &ldquo;Show me my team&rsquo;s performance for August&rdquo; with transactions, business volume, gross revenue, average contract value and average gross per transaction" loading="lazy" style="background:#F6F1E7">
+          <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
+        </span>
+        <span class="work-info">
+          <span class="cat">Data &amp; Analytics</span><span class="year">2024</span><h3>Executive KPI Dashboards</h3>
+        </span>
+      </button>
+
+    </div>
+    <p class="works-empty" id="worksEmpty">No projects in this category yet.</p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section-pad" id="about">
+  <div class="wrap section-inner">
+    <div class="about-grid">
+      <div class="about-portrait-wrap reveal">
+        <img class="about-portrait" src="assets/asset-7d735128234f.jpg" alt="Portrait of Axsh Shreshtha">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow reveal"><b>02</b> &middot; About Me</p>
+        <h2 class="reveal" style="--d:.08s">About<br>Me</h2>
+        <p class="reveal" style="--d:.16s">I&rsquo;m Head of AI &mdash; an AI Automation Specialist and LLM Engineer with 3+ years of experience turning complex business processes into intelligent, scalable systems. My work spans LLM-powered applications, AI agents and agentic pipelines built with n8n, the OpenAI API, Python and REST integrations.</p>
+        <p class="reveal" style="--d:.22s">I also build full-stack web experiences with React.js, Laravel and JavaScript &mdash; combining automation, data and design thinking to cut manual effort and help teams make faster decisions. Based in Dubai, UAE.</p>
+        <div class="stats reveal" style="--d:.28s">
+          <div class="stat"><p class="num">3+</p><p>Years of experience</p></div>
+          <div class="stat"><p class="num">6</p><p>Core disciplines</p></div>
+          <div class="stat"><p class="num">DXB</p><p>Based in Dubai, UAE</p></div>
+        </div>
+        <div class="expertise">
+          <ul>
+            <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="14" r=".6" fill="currentColor"/><circle cx="15" cy="14" r=".6" fill="currentColor"/></svg>AI Agents &amp; Agentic Workflows</li>
+            <li class="reveal" style="--d:.06s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg>LLM Integration &amp; RAG Systems</li>
+            <li class="reveal" style="--d:.12s"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6 8.2 10.4 16M18 8.2 13.6 16"/></svg>Automation with n8n &amp; APIs</li>
+            <li class="reveal" style="--d:.18s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Full-Stack Web Development</li>
+            <li class="reveal" style="--d:.24s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>Data Analytics &amp; ETL Pipelines</li>
+            <li class="reveal" style="--d:.3s"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>CRM &amp; Business Systems Integration</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" aria-labelledby="experience-title">
+  <div class="exp-wrap">
+    <div class="exp-grid">
+      <div class="exp-head">
+        <div class="exp-head-inner">
+          <p class="eyebrow reveal">03 &middot; Career</p>
+          <h2 id="experience-title" class="reveal">Experience</h2>
+          <p class="lede reveal">3+ years across real estate, logistics and SaaS teams.</p>
+        </div>
+      </div>
+      <div class="timeline-wrap">
+        <ol class="timeline">
+          <li class="exp is-current reveal">
+            <p class="date">October 2025 &ndash; Present &middot; Dubai, UAE</p>
+            <h3>Savoir Priv&eacute; Properties</h3>
+            <p class="role">AI Automation Specialist &amp; Data Analyst</p>
+            <p class="desc">Building an LLM assistant with the OpenAI API and n8n, agentic CRM workflows, the company website and 3D landing page, plus ETL, RAG and Power BI reporting.</p>
+          </li>
+          <li class="exp reveal" style="--d:.12s">
+            <p class="date">January 2024 &ndash; October 2025 &middot; Dubai, UAE</p>
+            <h3>PitStop Dubai</h3>
+            <p class="role">Full Stack Developer &amp; AI Integration Engineer</p>
+            <p class="desc">Built scalable REST APIs on AWS EC2 and Lambda, ML-ready data flows and third-party API automation, keeping MongoDB and MySQL data reliable.</p>
+          </li>
+          <li class="exp is-current reveal" style="--d:.24s">
+            <p class="date">January 2024 &ndash; Present &middot; Dubai, UAE</p>
+            <h3>Hello Tangi</h3>
+            <p class="role">CTO &amp; AI Systems Lead</p>
+            <p class="desc">Leading AI strategy and building analytics, sales-tracking and automation apps, with CRM and ERP integrations in n8n and optimised databases and APIs.</p>
+          </li>
+          <li class="exp reveal" style="--d:.36s">
+            <p class="date">2023 &ndash; 2024 &middot; India</p>
+            <h3>Zomato</h3>
+            <p class="role">CRM &amp; Data Operations Intern</p>
+            <p class="desc">Managed and validated large CRM datasets, supporting analytics-driven marketing campaigns and SEO initiatives.</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOOLS & CRAFT ================= -->
+<section class="section-pad" id="tools" style="overflow:hidden">
+  <span class="ghost" data-ghost>Tools</span>
+  <div class="wrap section-inner">
+    <div class="section-head">
+      <div class="reveal">
+        <p class="eyebrow"><b>04</b> &middot; Tools &amp; Craft</p>
+        <h2>Tools &amp;<br>Craft</h2>
+      </div>
+      <p class="lede reveal" style="--d:.12s">The stack behind the systems &mdash; AI and automation first, data engineering underneath, and a full-stack web toolkit in front.</p>
+    </div>
+    <div class="tools-grid">
+      <div class="tool reveal">
+        <svg viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7.5 6h9M6 8.2 10.4 16M18 8.2 13.6 16"/></svg>
+        <h3>n8n &amp; Zapier</h3><p>Agentic workflow automation connecting CRMs, APIs and LLMs.</p>
+      </div>
+      <div class="tool reveal" style="--d:.07s">
+        <svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+        <h3>OpenAI API</h3><p>LLM integration, prompt engineering and AI assistants.</p>
+      </div>
+      <div class="tool reveal" style="--d:.14s">
+        <svg viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg>
+        <h3>LangChain &amp; RAG</h3><p>Retrieval systems over contracts, listings and client records.</p>
+      </div>
+      <div class="tool reveal">
+        <svg viewBox="0 0 24 24"><path d="m8 6-5 6 5 6M16 6l5 6-5 6"/></svg>
+        <h3>Python &amp; SQL</h3><p>ETL pipelines, data modeling, Pandas, NumPy, Scikit-learn.</p>
+      </div>
+      <div class="tool reveal" style="--d:.07s">
+        <svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg>
+        <h3>Power BI</h3><p>Executive KPI dashboards and automated reporting.</p>
+      </div>
+      <div class="tool reveal" style="--d:.14s">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg>
+        <h3>React.js</h3><p>Modern front-ends and 3D scroll-driven landing pages.</p>
+      </div>
+      <div class="tool reveal">
+        <svg viewBox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5ZM3 13l9 5 9-5"/></svg>
+        <h3>Laravel &amp; Node.js</h3><p>Back-end APIs, PHP and database integration end to end.</p>
+      </div>
+      <div class="tool reveal" style="--d:.07s">
+        <svg viewBox="0 0 24 24"><path d="M17.5 18a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 10.6 4 4 0 0 0 7 18h10.5Z"/></svg>
+        <h3>AWS &amp; Azure</h3><p>EC2 and Lambda services for real-time, high-volume data.</p>
+      </div>
+      <div class="tool reveal" style="--d:.14s">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.4 3.4-5 6.5-5s5.7 1.6 6.5 5M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 15.4c1.6.7 2.7 2.2 3.1 4.6"/></svg>
+        <h3>CRM Platforms</h3><p>Salesforce, HubSpot, Zoho, Pipedrive, Goyzer, Bitrix24.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="section-pad" id="education" style="overflow:hidden">
+  <span class="ghost" data-ghost>Study</span>
+  <div class="wrap section-inner">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:24px"><b>05</b> &middot; Education</p>
+      <h2>Education</h2>
+    </div>
+    <div class="edu-rows" style="margin-top:56px">
+      <div class="edu-row reveal">
+        <div>
+          <h3>Bachelor of Technology &mdash; Computer Science</h3>
+          <p class="where">Chandigarh University</p>
+        </div>
+        <p class="when">2024</p>
+      </div>
+    </div>
+    <p class="eyebrow edu-label reveal">Certifications</p>
+    <div class="edu-rows">
+      <div class="edu-row reveal">
+        <div>
+          <h3>Oracle Cloud Infrastructure AI Foundations Associate</h3>
+          <p class="where">Oracle</p>
+        </div>
+        <p class="when">Certification</p>
+      </div>
+      <div class="edu-row reveal">
+        <div>
+          <h3>Machine Learning Specialization</h3>
+          <p class="where">Coursera / DeepLearning.AI</p>
+        </div>
+        <p class="when">Certification</p>
+      </div>
+      <div class="edu-row reveal">
+        <div>
+          <h3>AWS Cloud Computing Certification</h3>
+          <p class="where">Amazon Web Services</p>
+        </div>
+        <p class="when">Certification</p>
+      </div>
+      <div class="edu-row reveal">
+        <div>
+          <h3>Generative AI &amp; LLM Engineering</h3>
+          <p class="where">Coursework</p>
+        </div>
+        <p class="when">Certification</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section-pad contact" id="contact" style="overflow:hidden;padding-bottom:70px">
+  <span class="ghost" data-ghost>Contact</span>
+  <div class="wrap section-inner">
+    <p class="eyebrow reveal" style="margin-bottom:24px"><b>06</b> &middot; Contact</p>
+    <h2 class="reveal" style="--d:.08s">Let&rsquo;s Build<br>Something <em>Intelligent.</em></h2>
+    <p class="contact-lede reveal" style="--d:.16s">Have a process that eats hours every week, data nobody can query, or a product that needs an AI layer? Let&rsquo;s talk about automating it.</p>
+    <div class="contact-cta reveal" style="--d:.22s">
+      <button class="btn btn-dark" type="button" data-enquiry-open>Start a Conversation <span class="arr">&#8599;</span></button>
+      <a class="btn btn-outline" href="assets/resume.pdf" download>Download Resume <span class="arr">&#8595;</span></a>
+    </div>
+    <div class="contact-rows reveal" style="--d:.1s">
+      <div class="contact-row">
+        <p class="eyebrow">Email</p>
+        <a class="big-link" href="mailto:axshshre.03@gmail.com">axshshre.03@gmail.com</a>
+        <button class="copy-btn copy-email" type="button">Copy email</button>
+      </div>
+      <div class="contact-row">
+        <p class="eyebrow">Phone</p>
+        <a class="big-link" href="tel:+971529963778">+971 52 996 3778</a>
+        <span></span>
+      </div>
+      <div class="contact-row">
+        <p class="eyebrow">Location</p>
+        <p class="big-val">Dubai, UAE</p>
+        <span></span>
+      </div>
+    </div>
+    <div class="contact-socials reveal">
+      <a class="circle-btn" href="mailto:axshshre.03@gmail.com" aria-label="Email Axsh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+      </a>
+      <a class="circle-btn" href="tel:+971529963778" aria-label="Call Axsh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </a>
+      <button class="circle-btn copy-email" type="button" aria-label="Copy email address">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="logo" href="#home">Axsh<span>.</span></a>
+      <p>&copy; 2026 Axsh Shreshtha &middot; Head of AI | AI Automation Specialist &middot; Dubai, UAE</p>
+      <a class="top" href="#home">Back to top &#8593;</a>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backTop" aria-label="Back to top" aria-hidden="true" tabindex="-1">&#8593;</button>
+
+<!-- ================= PROJECT DIALOG ================= -->
+<div class="dialog" id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" aria-hidden="true">
+  <button class="dialog-close" id="dialogClose" aria-label="Close project">&times;</button>
+  <div class="dialog-panel" id="dialogPanel">
+    <div class="dialog-grid">
+      <div class="dialog-media">
+        <div class="frame" id="dialogFrame"></div>
+      </div>
+      <div class="dialog-info">
+        <p class="cat" id="dialogCat"></p>
+        <h3 id="dialogTitle"></h3>
+        <p class="subtitle" id="dialogSubtitle" hidden></p>
+        <p class="desc" id="dialogDesc"></p>
+        <ul class="dialog-points" id="dialogPoints" hidden></ul>
+        <p class="tools-label">Tools</p>
+        <ul class="tool-chips" id="dialogTools"></ul>
+        <div class="dialog-actions">
+          <button class="dialog-discuss" type="button" data-enquiry-open data-enquiry-similar>Discuss a similar project <span aria-hidden="true">&#8599;</span></button>
+          <a class="dialog-github" id="dialogLive" href="#" target="_blank" rel="noopener noreferrer" hidden>Live Project <span aria-hidden="true">&#8599;</span></a>
+          <a class="dialog-github" id="dialogGithub" href="#" target="_blank" rel="noopener noreferrer" hidden>View on GitHub <span aria-hidden="true">&#8599;</span></a>
+        </div>
+      </div>
+    </div>
+    <nav class="dialog-nav" aria-label="Project navigation">
+      <button type="button" id="dialogPrev"><span aria-hidden="true">&#8592;</span><span id="dialogPrevTitle"></span></button>
+      <button type="button" class="next" id="dialogNext"><span id="dialogNextTitle"></span><span aria-hidden="true">&#8594;</span></button>
+    </nav>
+  </div>
+</div>
+
+
+<!-- ================= CLIENT ENQUIRY POPUP ================= -->
+<div class="enquiry-backdrop" id="enquiryBackdrop" hidden>
+  <div class="enquiry-panel" id="enquiryPanel" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle" aria-describedby="enquiryDesc" tabindex="-1">
+    <button class="enquiry-close" id="enquiryClose" type="button" aria-label="Close enquiry form">&times;</button>
+    <p class="eyebrow">Client Enquiry</p>
+    <h3 id="enquiryTitle">Let&rsquo;s <em>Talk.</em></h3>
+    <p class="enquiry-lede" id="enquiryDesc">Tell me a little about your project and I&rsquo;ll get back to you by email.</p>
+
+    <form class="enquiry-form" id="enquiryForm" novalidate>
+      <div class="enquiry-field">
+        <label for="enquiryName">Your name <span class="req" aria-hidden="true">*</span></label>
+        <input id="enquiryName" name="name" type="text" autocomplete="name" placeholder="e.g. Sarah Ahmed" maxlength="100" required aria-describedby="enquiryNameError">
+        <p class="field-error" id="enquiryNameError">Please enter your name.</p>
+      </div>
+      <div class="enquiry-field">
+        <label for="enquiryEmail">Email <span class="req" aria-hidden="true">*</span></label>
+        <input id="enquiryEmail" name="email" type="email" autocomplete="email" placeholder="you@company.com" maxlength="160" required aria-describedby="enquiryEmailError">
+        <p class="field-error" id="enquiryEmailError">Please enter a valid email address.</p>
+      </div>
+      <div class="enquiry-field">
+        <label for="enquiryCompany">Company <span class="opt">(optional)</span></label>
+        <input id="enquiryCompany" name="company" type="text" autocomplete="organization" placeholder="Company or brand" maxlength="120">
+      </div>
+      <div class="enquiry-field">
+        <label for="enquiryType">Project type</label>
+        <select id="enquiryType" name="projectType">
+          <option value="">Select project type</option>
+          <option>AI Automation</option>
+          <option>LLM / AI Agent</option>
+          <option>Web Development</option>
+          <option>Data Analytics</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="enquiry-field full">
+        <label for="enquiryBudget">Budget range <span class="opt">(optional)</span></label>
+        <select id="enquiryBudget" name="budget">
+          <option value="">Select a range</option>
+          <option>Under $1,000</option>
+          <option>$1,000 &ndash; $3,000</option>
+          <option>$3,000 &ndash; $5,000</option>
+          <option>$5,000 &ndash; $10,000</option>
+          <option>$10,000+</option>
+          <option>Not sure yet</option>
+        </select>
+      </div>
+      <div class="enquiry-field full">
+        <label for="enquiryMessage">About your project <span class="req" aria-hidden="true">*</span></label>
+        <textarea id="enquiryMessage" name="message" placeholder="What are you building, what problem should it solve, and any timeline you have in mind?" maxlength="4000" required aria-describedby="enquiryMessageError"></textarea>
+        <p class="field-error" id="enquiryMessageError">Please tell me a little about your project.</p>
+      </div>
+      <input class="enquiry-honey" id="enquiryHoney" name="_honey" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="enquiry-status" id="enquiryStatus" role="alert" aria-live="assertive"></div>
+      <button class="btn btn-dark enquiry-submit" id="enquirySubmit" type="submit">Send Enquiry <span class="arr">&#8599;</span></button>
+      <p class="enquiry-alt">Prefer email? Write to <a href="mailto:axshshre.03@gmail.com">axshshre.03@gmail.com</a></p>
+    </form>
+
+    <div class="enquiry-success" id="enquirySuccess" hidden>
+      <div class="tick" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      </div>
+      <h4>Enquiry Sent</h4>
+      <p id="enquirySuccessText">Thanks &mdash; your message is on its way. I&rsquo;ll reply to your email shortly.</p>
+      <button class="btn btn-dark" id="enquiryDone" type="button">Done</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var finePointer = window.matchMedia("(pointer: fine)").matches;
+
+  /* ---------- Project data ---------- */
+  var projects = {
+    savoirsocial:{cat:"AI & Automation",year:"2026",title:"Savoir Social Studio \u2014 AI-Powered Social Media Automation",
+      subtitle:"Project type: AI Automation | Full-Stack Development | Enterprise Application",
+      desc:"Developed a customized social media management platform for Savoir Priv\u00E9 Properties, integrating AI-powered image analysis, automated caption generation, multi-platform scheduling, and approval workflows to streamline real estate marketing operations.",
+      points:[
+        "AI-generated captions based on uploaded property images",
+        "Multi-platform content scheduling and publishing",
+        "Team collaboration and role-based approval workflows",
+        "Centralized media library and performance analytics",
+        "Google and Microsoft authentication, with a responsive mobile sign-up",
+        "Channel connections include LinkedIn, Instagram, Facebook Page, YouTube, Google My Business, Bluesky, WordPress, Threads, TikTok, Pinterest, Discord and more"
+      ],
+      num:"Connect \u00B7 Plan \u00B7 Track",impact:"the workflow runs 01 Connect channels \u2014 choose a platform and sign in \u2014 02 Plan the week, creating and scheduling posts in Calendar, and 03 Track performance across watch time, likes and subscribers.",
+      tech:"Next.js \u00B7 NestJS \u00B7 TypeScript \u00B7 PostgreSQL \u00B7 Redis \u00B7 Prisma \u00B7 Temporal \u00B7 Docker \u00B7 OpenAI API",
+      live:"https://social.savoirproperties.com",
+      link:"https://github.com/Axsh-py/Savoir-social-studio",
+      media:[
+        {src:"assets/asset-fb1261305093.gif",alt:"Animated Savoir Social Studio walkthrough at social.savoirproperties.com \u2014 connecting channels such as LinkedIn, Instagram, Facebook Page, YouTube, Threads, TikTok, Pinterest and Discord, beside a mobile sign-up screen with Google and Microsoft options; workflow: 01 Connect channels, 02 Plan the week, 03 Track performance"},
+        {src:"assets/asset-dbcf8d9aa0a2.png",alt:"Savoir Social Studio overview \u2014 the channel connection grid and mobile sign-up with Google and Microsoft, above the three-step workflow: connect channels, plan the week in Calendar, and track watch time, likes and subscribers"}
+      ]},
+    savoirassistant:{cat:"AI & Automation",year:"2026",title:"Savoir Assistant \u2014 Real Estate Chatbot",
+      subtitle:"Savoir Priv\u00E9 Properties, Dubai \u00B7 Conversational property search",
+      desc:"Developed an interactive real estate chatbot for Savoir Priv\u00E9 Properties, Dubai, enabling users to discover properties through conversational and voice-based searches. It combines property filtering, interactive listing cards, an investment ROI calculator, and automated lead capture forms to streamline customer enquiries. In this version the general responses are scripted, and the property cards use the repository\u2019s sample demo listings.",
+      points:[
+        "Conversational property search",
+        "Voice recognition and text input",
+        "Location, budget and bedroom filters",
+        "Interactive property listings",
+        "ROI and rental yield calculator",
+        "Customer lead capture",
+        "Quick actions \u2014 Buy Property, Rent Property, View Apartments and Contact Us \u2014 with property cards showing price, beds, baths, sqft, developer and a rental-yield badge"
+      ],
+      num:"Search \u00B7 Calculator \u00B7 Enquiry",impact:"the flow runs Search \u2014 conversational and voice-based property discovery with location, budget and bedroom filters \u2014 Calculator, estimating ROI and rental yield, and Enquiry, capturing customer leads for an agent, all in one conversation.",
+      tech:"React \u00B7 TypeScript \u00B7 Vite \u00B7 Tailwind CSS \u00B7 REST APIs \u00B7 Web Speech API",
+      link:"https://github.com/Axsh-py/Advancedrealestateaichatbot",
+      media:[
+        {src:"assets/asset-f94ead06fc21.gif",alt:"Animated Savoir Assistant walkthrough \u2014 the actual chatbot interface for Savoir Priv\u00E9 Properties with quick actions to buy or rent a property, view apartments or contact the team, voice and text input, and demo property listing cards; workflow: Search, Calculator, Enquiry"},
+        {src:"assets/asset-1a80a83234c6.png",alt:"Savoir Assistant overview \u2014 explore Dubai homes, estimate rental yields and contact an agent in one conversation, beside a chat showing demo listing cards with price, beds, baths, size, developer and yield badge"}
+      ]},
+    assistant:{cat:"AI & Automation",year:"2025",title:"LLM-Powered Enterprise AI Assistant",
+      desc:"Built a production AI assistant using the OpenAI API, n8n and Python, enabling non-technical staff to query live business data in natural language instead of waiting on manual reports.",
+      num:"70%",impact:"reduction in ad-hoc data requests, saving ~20 hours per week across the team.",
+      tech:"OpenAI API · n8n · Python · REST APIs",
+      media:[
+        {src:"assets/asset-21bb5f037214.png",alt:"LLM-Powered Enterprise AI Assistant illustrative poster, developed by Axsh Shreshtha \u2014 \u201CAsk your business data\u201D: ask in plain language, n8n + OpenAI route the question into a query, live business data is fetched through secure REST APIs, and the answer returns instantly as charts and tables in the chat; demo question \u201CWhich regions grew fastest this quarter?\u201D with a bar chart and region growth table on illustrative demo data; 70% fewer ad-hoc requests, ~20h saved per week"}
+      ]},
+    aiframes:{cat:"AI & Automation",year:"2026",title:"AI Frames \u2014 AI Image & Video Generation Studio",
+      subtitle:"Desktop application \u00B7 Local GPU \u00B7 Built on ComfyUI",
+      desc:"Developed a desktop application that enables users to generate AI-powered images and videos using their local GPU \u2014 \u201CAI images & video, locally.\u201D AI Frames handles the setup automatically, so no Python, editor or terminal needs to be installed, and models, uploaded media and results stay in the folders the user chooses. It includes a searchable model library, resumable downloads, and an integrated AI assistant for workflow troubleshooting, video frame analysis, and intelligent editing suggestions.",
+      points:[
+        "Local AI image and video generation on your own GPU",
+        "Text-to-Video and Image-to-Video workflows",
+        "Automated installation and setup \u2014 Python and dependencies installed automatically",
+        "Searchable AI model library with resumable downloads and model management",
+        "Integrated AI workflow assistant for troubleshooting and editing suggestions",
+        "Video frame analysis \u2014 preview frames before you share them"
+      ],
+      num:"Setup \u00B7 Models \u00B7 Assistant",impact:"the workflow runs 01 Desktop setup \u2014 install Python and dependencies automatically \u2014 02 Model library, finding the files each workflow needs, and 03 OpenAI assistant, previewing frames before you share them.",
+      tech:"Python \u00B7 Electron \u00B7 JavaScript \u00B7 Node.js \u00B7 PyTorch \u00B7 OpenAI API \u00B7 ComfyUI",
+      link:"https://github.com/Axsh-py/Ai_frames",
+      media:[
+        {src:"assets/asset-74c1f39e20f6.gif",alt:"Animated AI Frames desktop walkthrough \u2014 AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, showing local GPU and storage setup, with the workflow 01 Desktop setup, 02 Model library, 03 OpenAI assistant"},
+        {src:"assets/asset-49bbbc9e942b.png",alt:"AI Frames desktop preview overview \u2014 your models, your computer: local GPU setup with models, media and results kept in chosen folders, above the three-step workflow of desktop setup, model library and OpenAI assistant"}
+      ]},
+    rag:{cat:"AI & Automation",year:"2025",title:"RAG Document Intelligence System",
+      subtitle:"Document Intelligence prototype \u00B7 Ask this document",
+      desc:"Built an AI-powered document intelligence prototype that enables users to search PDFs using natural language, retrieve relevant information, and verify answers through interactive citations and highlighted source passages.",
+      points:[
+        "Natural language document search",
+        "AI-generated answers grounded in document content",
+        "Page-level citations and source highlighting \u2014 in the demo shown, citations link to Page 25 and Page 27 with the supporting passages highlighted",
+        "Interactive PDF viewer, with source cards that jump to the cited page and a full-page view",
+        "Offline document retrieval",
+        "38 pages indexed in the demo shown (The Acres.pdf), asked through the \u201CAsk about this document\u2026\u201D prompt"
+      ],
+      num:"Ask \u00B7 Cite \u00B7 Verify",impact:"ask \u201CWhich villas have a shaded terrace?\u201D and the prototype answers from the document itself, citing Page 25 and Page 27 so every answer can be checked against the highlighted source passage.",
+      tech:"JavaScript \u00B7 Node.js \u00B7 Qwen2.5 \u00B7 NLP \u00B7 RAG \u00B7 PDF Processing",
+      media:[
+        {type:"video",src:"assets/asset-c82c85e3832b.mp4",poster:"assets/asset-b7100bab5512.png",width:1320,height:990,alt:"RAG Document Intelligence System prototype video \u2014 Document Intelligence with 38 pages indexed from The Acres.pdf: asking \u201CWhich villas have a shaded terrace?\u201D returns a grounded answer with citations to Page 25 and Page 27, highlighted source passages in the interactive PDF viewer, and source cards that jump to the cited page"},
+        {src:"assets/asset-b7100bab5512.png",alt:"RAG Document Intelligence System prototype \u2014 Document Intelligence, 38 pages indexed: The Acres.pdf open at page 25 of 38 beside the question \u201CWhich villas have a shaded terrace?\u201D, answered with citations 1 and 2, source cards for Page 25 and Page 27, the shaded-terrace passage highlighted in the PDF, and an \u201CAsk about this document\u2026\u201D prompt"}
+      ]},
+    otminvoice:{cat:"AI & Automation",year:"2026",title:"AI-Powered Invoice Processing & OTM Automation",
+      subtitle:"OTM AI Invoice Preprocessor \u00B7 Role: AI Automation Developer",
+      desc:"Developed an intelligent invoice processing system that extracts freight invoice data using OCR and AI, matches invoices with shipment records, validates VAT, and detects duplicates. Built an interactive dashboard with human review workflows, audit trails, and automated JSON draft generation for Oracle Transportation Management (OTM).",
+      points:[
+        "OCR and AI extraction of freight invoice data, from PDF upload and email intake",
+        "Shipment-record matching, VAT validation and duplicate detection",
+        "Interactive dashboard with processed invoices, review queue and status distribution",
+        "Human review workflow \u2014 source document beside the extracted fields, with review & correct fields and AI auto-fill for missing fields",
+        "Audit trails on every correction",
+        "Automated JSON draft generation for Oracle Transportation Management (OTM), with an OTM draft viewer",
+        "Vendor dashboard, vendor learning and invoice comparison",
+        "Workflow: Dashboard, PDF upload, Validation, OTM JSON, Human review"
+      ],
+      num:"20 sample invoices",impact:"processed in the demo data shown, with 2 duplicates flagged \u2014 sample data, not production results. Developed by Axsh Shreshtha.",
+      tech:"Python 3.11 \u00B7 Streamlit \u00B7 OpenAI GPT-4o-mini \u00B7 Tesseract OCR v5 \u00B7 SQLite (WAL) \u00B7 Pydantic \u00B7 Oracle OTM",
+      media:[
+        {src:"assets/asset-5389440c1b05.gif",alt:"Animated OTM AI Invoice Preprocessor walkthrough, developed by Axsh Shreshtha \u2014 real-time invoice intake, enrichment and OTM draft generation on sample data: 20 sample invoices processed and 2 duplicates flagged, with upload invoice, email intake, processed invoices, review queue, OTM draft viewer, vendor dashboard, invoice comparison and vendor learning; workflow: Dashboard, PDF upload, Validation, OTM JSON, Human review"},
+        {src:"assets/asset-4a2591d0f4c3.png",alt:"OTM AI Invoice Preprocessor review screen, developed by Axsh Shreshtha \u2014 Dubai to Mumbai freight invoice review on sample data: the source tax invoice beside review & correct fields, with AI auto-fill for missing fields and the VAT and total highlighted before the OTM JSON draft is generated"}
+      ]},
+    pipeline:{cat:"AI & Automation",year:"2025",title:"Automated CRM-to-Reporting Pipeline",
+      desc:"Engineered an n8n + Python pipeline pulling data from Salesforce and Bitrix24 into automated Power BI dashboards, eliminating manual reporting entirely.",
+      num:"Real-time",impact:"KPI visibility for executives, with zero manual report preparation.",
+      tech:"n8n · Python · Salesforce · Bitrix24 · Power BI"},
+    ninebnb:{cat:"AI & Automation",year:"2026",title:"AI Content Intelligence & Automation Platform",
+      subtitle:"9BNB \u2013 AI Content Intelligence & Automation Platform \u00B7 Role: AI & Automation Developer",
+      desc:"9BNB Content Studio generates daily articles for vacation rentals through a four-step workflow \u2014 import the listing, select a local topic, draft and fact-check, then review in Content Studio before anything is published. Approved articles appear in the demo 9BNB Journal (for example, a local guide to food and dining in Puebla).",
+      points:[
+        "AI-powered blog and destination content generation",
+        "Automated property data ingestion and location verification",
+        "Scheduled destination research and local news monitoring",
+        "Source-based fact-checking and duplicate content prevention",
+        "SEO optimization and editorial approval workflows",
+        "Independent Laravel microservice with Redis background processing"
+      ],
+      num:"1,145",impact:"tests passed (local report, 5 Dec 2026).",
+      tech:"PHP \u00B7 Laravel 13 \u00B7 MySQL 8 \u00B7 Redis \u00B7 Horizon \u00B7 Claude AI \u00B7 Docker \u00B7 REST APIs",
+      link:"https://github.com/Axsh-py/9bnb-automation",
+      media:[
+        {src:"assets/asset-2d40b5966ddd.gif",alt:"Animated 9BNB Content Studio walkthrough \u2014 AI content automation workflow: import the listing, select a local topic, draft and fact-check, then review in Content Studio"},
+        {src:"assets/asset-a00f26245c4b.png",alt:"9BNB Content Studio overview \u2014 daily articles for vacation rentals, the four-step editorial workflow, and a demo 9BNB Journal article"}
+      ]},
+    savoirseo:{cat:"AI & Automation",year:"2026",title:"AI-Powered SEO Audit & Optimization Platform",
+      subtitle:"Savoir SEO \u2013 AI-Powered SEO Audit & Optimization Platform \u00B7 Role: AI & Automation Developer",
+      desc:"Savoir SEO follows a three-step workflow \u2014 audit a website (scan a single page or crawl the entire site), prepare a fix (AI edits the code on a separate Git branch), then verify the changes by re-testing before human review. It customizes an open-source SEO framework into an enterprise-focused dashboard covering technical SEO, content analysis, schema validation and Generative Engine Optimization (GEO), with audit comparison, issue tracking and PDF, HTML and Excel reporting.",
+      points:[
+        "Customized an open-source SEO framework into an enterprise-focused dashboard",
+        "Automated single-page and full-website SEO audits",
+        "Integrated technical SEO, content analysis, schema validation and Generative Engine Optimization (GEO)",
+        "Implemented AI-assisted code fixes with isolated Git branches and automated re-testing",
+        "Developed audit comparison, issue tracking and PDF, HTML and Excel reporting",
+        "Implemented role-based access control, background processing and Docker-based isolation"
+      ],
+      num:"18 \u2192 0",impact:"failed metadata checks in a local test \u2014 3 rules across 6 pages (Canonical URL, og:url and og:image), each verified clean after the AI-assisted fix.",
+      tech:"Python \u00B7 Claude AI \u00B7 Claude Code \u00B7 SQLite \u00B7 Docker \u00B7 Chromium \u00B7 Git \u00B7 Google Search Console \u00B7 GA4 \u00B7 PageSpeed Insights",
+      link:"https://github.com/Axsh-py/Savoir_seo",
+      media:[
+        {src:"assets/asset-d53b29eb9175.gif",alt:"Animated Savoir SEO walkthrough \u2014 SEO audits and AI-assisted fixes: audit a website, prepare a fix on a separate Git branch, then verify the changes, with failed metadata checks going from 18 to 0"},
+        {src:"assets/asset-fae8d5b06e40.png",alt:"Savoir SEO overview \u2014 SEO audits and AI-assisted fixes, the audit, fix and verify workflow, and a local test result of 18 failed metadata checks reduced to 0, with PDF, HTML and Excel exports"}
+      ]},
+    savagentsai:{cat:"Data & Analytics",year:"2026",title:"AI-Powered Real Estate Analytics",
+      subtitle:"Sav Agents AI \u00B7 CRM Analytics Copilot",
+      desc:"Developed an AI-powered CRM analytics assistant that transforms real estate data into actionable insights through conversational queries. Built role-based reports for lead prioritization, follow-up tracking, agent performance, revenue analysis, and sales pipeline monitoring. Unlike a customer-facing property chatbot, Sav Agents AI is an internal sales copilot: agents see their own leads, while managers see team KPIs, revenue and pipeline performance.",
+      points:[
+        "Conversational CRM queries with intent routing \u2014 ask in plain language, get a structured analytics report back",
+        "Hot-lead prioritization with reasons, including lead scoring from 0\u2013100 across budget, timeline and intent",
+        "Follow-up and stale-lead tracking, with next best actions and follow-up scripts for each lead",
+        "Data-quality and coverage scores \u2014 in the Portfolio Demo shown: 100% contact coverage, 71.4% budget coverage and a 77.1% AI data-quality score",
+        "Source and pipeline filters, including Property Finder, Bayut and UK Call Centre",
+        "Manager team-performance reports: transactions, business volume, gross revenue, average contract value and average gross per transaction",
+        "Role-based access and reporting \u2014 agents work their own leads, managers monitor team KPIs, revenue and the sales pipeline",
+        "CRM data from Pipedrive and Goyzer, with Power BI reporting and a configurable OpenAI integration"
+      ],
+      num:"Ask \u00B7 Prioritize \u00B7 Act",impact:"ask \u201CShow my hot leads and tell me which ones I should prioritize today and why\u201D or \u201CShow me my team\u2019s performance for August\u201D and the copilot returns the report with the next action attached. All figures shown are Portfolio Demo data, not production results.",
+      tech:"Data Analytics \u00B7 Business Intelligence \u00B7 React \u00B7 TypeScript \u00B7 Laravel 12 \u00B7 Pipedrive CRM \u00B7 Goyzer \u00B7 Power BI \u00B7 OpenAI",
+      link:"https://github.com/Axsh-py/Savagentsai",
+      media:[
+        {type:"video",src:"assets/asset-52ddf7ecee88.mp4",poster:"assets/asset-b95988d0c176.png",alt:"Sav Agents AI video walkthrough, Portfolio Demo data \u2014 the CRM analytics copilot answering \u201CShow my hot leads and tell me which ones I should prioritize today and why\u201D with AI Lead Intelligence for all active CRM leads, then scrolling scored lead cards with masked contact details, source, pipeline stage and next action"},
+        {src:"assets/asset-b95988d0c176.png",alt:"Sav Agents AI Lead Intelligence report, Portfolio Demo data \u2014 7 open leads, 6 needing follow-up, 100% contact coverage, 71.4% budget coverage, 6 priority leads needing action, 4 stale for more than 7 days and a 77.1% AI data-quality score, with Property Finder, UK Call Centre and Bayut source breakdown and recommended next actions"},
+        {src:"assets/asset-ae0a948c0769.png",alt:"Sav Agents AI Team Performance report for a manager, Portfolio Demo data \u2014 answering \u201CShow me my team\u2019s performance for August\u201D with period transactions, business volume, gross revenue, average contract value and average gross per transaction, beside Market Snapshot, Calls This Week, Luxury Price Drops and Team Management"}
+      ]},
+    website:{cat:"Web Development",year:"2025",title:"Savoir Priv\u00E9 Properties",
+      subtitle:"Website \u00B7 Role: Frontend Developer",
+      desc:"Developed a responsive luxury real estate platform for a Dubai-based brokerage, featuring advanced property search, dynamic filtering, interactive property galleries, off-plan developments and international property discovery. Built reusable frontend components and smooth animations to enhance the desktop and mobile browsing experience.",
+      points:[
+        "Advanced property search with dynamic filtering across Buy, Rent and Off Plan listings",
+        "Interactive property galleries, including Savoir\u2019s Collection",
+        "Off-plan developments and international property discovery through Global Projects",
+        "Navigation for Buy, Rent, Off Plan, Global Projects, Savoir\u2019s Collection and About, with a List Your Property action",
+        "Reusable frontend components with smooth animations for desktop and mobile",
+        "Sections: 01 Homepage, 02 Property filters, 03 Savoir\u2019s Collection, 04 Global network",
+        "Mobile In the Spotlight view of Savoir\u2019s Collection, with For Rent, For Sale and Off Plan filters"
+      ],
+      num:"Dubai \u00B7 Global",impact:"\u201CEvery life has its address. Find yours.\u201D A search-led homepage for the Dubai brokerage, frontend by Axsh Shreshtha, carrying the same luxury browsing experience from desktop to mobile.",
+      tech:"React.js \u00B7 TypeScript \u00B7 Tailwind CSS \u00B7 Framer Motion \u00B7 React Router",
+      live:"https://savoirproperties.com",
+      liveLabel:"Live Website",
+      media:[
+        {src:"assets/asset-368f00f0a67d.gif",alt:"Animated Savoir Priv\u00E9 Properties walkthrough, frontend by Axsh Shreshtha \u2014 the luxury real estate website at savoirproperties.com: \u201CEvery life has its address. Find yours.\u201D with property search, Buy, Rent, Off Plan, Global Projects, Savoir\u2019s Collection, About and List Your Property navigation, beside a mobile In the Spotlight view with For Rent, For Sale and Off Plan filters; sections: 01 Homepage, 02 Property filters, 03 Savoir\u2019s Collection, 04 Global network"},
+        {src:"assets/asset-6d70eab42671.png",alt:"Savoir Priv\u00E9 Properties website preview, frontend by Axsh Shreshtha \u2014 a luxury living room hero with search at savoirproperties.com and a mobile Savoir\u2019s Collection view, above the Homepage, Property filters, Savoir\u2019s Collection and Global network sections"}
+      ]},
+    savoirmayfair:{cat:"Web Development",year:"2026",title:"Savoir \u00D7 Mayfair",
+      subtitle:"Real Estate Website \u00B7 Role: Frontend Developer & UI/UX Designer",
+      desc:"Developed a premium, responsive real estate website showcasing the international partnership between Savoir Priv\u00E9 Properties and Mayfair International Realty. Implemented interactive scroll animations, dynamic London\u2013Dubai connections, live international clocks, luxury property galleries and integrated consultation forms.",
+      points:[
+        "Interactive scroll animations across a premium, responsive layout",
+        "Dynamic London\u2013Dubai connections, with a personal introduction between the two offices",
+        "Live international clocks for London and Dubai",
+        "Luxury property galleries for Dubai residences",
+        "Integrated consultation forms \u2014 Book a Consultation and View Residences",
+        "Sections: 01 Welcome, 02 The partnership, 03 Dubai residences, 04 Private consultation",
+        "Mobile Call, WhatsApp and Book actions, with London and Dubai office cards"
+      ],
+      num:"London \u00B7 Dubai",impact:"\u201CYour home in Dubai. A welcome in London.\u201D Savoir Priv\u00E9 Properties is the exclusive Mayfair International member in Dubai \u2014 partnership from 20 Nov 2026, Mayfair established 1995 with +470 offices \u2014 so a search can start in Mayfair and end with keys on the Gulf.",
+      tech:"HTML5 \u00B7 CSS3 \u00B7 JavaScript \u00B7 SVG \u00B7 Lenis \u00B7 FormSubmit \u00B7 GitHub Actions",
+      live:"https://mayfair.savoirproperties.com",
+      liveLabel:"Live Website",
+      media:[
+        {src:"assets/asset-342836ca1b8d.gif",alt:"Animated Savoir \u00D7 Mayfair walkthrough, developed by Axsh Shreshtha \u2014 the real estate website at mayfair.savoirproperties.com: \u201CYour home in Dubai. A welcome in London.\u201D with live London and Dubai clocks, Book a Consultation and View Residences, beside a mobile view with London and Dubai office cards and Call, WhatsApp and Book actions; sections: 01 Welcome, 02 The partnership, 03 Dubai residences, 04 Private consultation"},
+        {src:"assets/asset-e41509fb8b61.jpg",alt:"Savoir \u00D7 Mayfair overview, developed by Axsh Shreshtha \u2014 Savoir Priv\u00E9 Properties as the exclusive Mayfair International member in Dubai, partnership from 20 Nov 2026, established 1995, +470 offices, with live London and Dubai clocks above the Welcome, partnership, Dubai residences and private consultation sections"}
+      ]},
+    triplink:{cat:"Web Development",year:"2026",title:"Triplink Tours",
+      subtitle:"Travel Website & CMS \u00B7 Role: Full-Stack Developer",
+      desc:"Developed a full-stack travel platform featuring domestic and international tour packages, advanced search filters, detailed itineraries and email-based trip enquiries. Built a custom admin dashboard to manage destinations, pricing, promotional banners and travel packages through a SQLite-backed content management system.",
+      points:[
+        "Domestic and international tour packages with advanced search filters",
+        "Detailed itineraries for every trip",
+        "Email-based trip enquiries, with Enquire Now on each trip card",
+        "Custom admin dashboard to manage destinations, pricing, promotional banners and travel packages",
+        "SQLite-backed content management system behind the dashboard",
+        "Featured destinations including Leh Ladakh, Kashmir Valley, Spiti Valley, Meghalaya, Rajasthan and Dubai",
+        "Sections: 01 Destinations, 02 Trip filters, 03 Itinerary, 04 Enquiry form, 05 Admin panel",
+        "Mobile trip cards with duration, seats, starting price and Enquire Now"
+      ],
+      num:"Destinations \u00B7 CMS",impact:"from Leh Ladakh, \u201CThe Land of High Passes\u201D, to Dubai \u2014 travellers filter trips, read the itinerary and enquire by email, while the admin panel keeps destinations, pricing, banners and packages up to date. Developed by Axsh Shreshtha.",
+      tech:"React.js \u00B7 TypeScript \u00B7 Node.js \u00B7 SQLite \u00B7 Tailwind CSS \u00B7 Vite",
+      live:"https://axsh-py.github.io/Triplinkwebsite/",
+      liveLabel:"Website Demo",
+      media:[
+        {src:"assets/asset-3e34300e0411.gif",alt:"Animated Triplink Tours walkthrough, developed by Axsh Shreshtha \u2014 the travel website and CMS at axsh-py.github.io/Triplinkwebsite: featured destination Leh Ladakh, \u201CThe Land of High Passes\u201D, with Kashmir Valley, Spiti Valley, Meghalaya and Rajasthan cards, Book Your Adventure, Explore Now and Get Details, beside a mobile Dubai trip card with duration, seats, starting price and Enquire Now; sections: 01 Destinations, 02 Trip filters, 03 Itinerary, 04 Enquiry form, 05 Admin panel"},
+        {src:"assets/asset-6037883882e4.png",alt:"Triplink Tours overview, developed by Axsh Shreshtha \u2014 a full-stack travel platform for domestic and international tour packages with search filters, detailed itineraries, email-based enquiries and a SQLite-backed admin dashboard, above the Destinations, Trip filters, Itinerary, Enquiry form and Admin panel sections"}
+      ]},
+    hellotangi:{cat:"Web Development",year:"2026",title:"Hello Tangi \u2013 Interactive Digital Marketing Website",
+      subtitle:"Creative Agency Website \u00B7 Role: Frontend Developer",
+      desc:"Developed an interactive digital marketing agency website featuring animated typography, scroll-driven transitions, dynamic campaign metrics, industry-specific case studies, and an interactive meeting request form. Integrated smooth scrolling and automated deployment through GitHub Actions.",
+      points:[
+        "Animated typography and kinetic type across the brand intro",
+        "Scroll-driven transitions with smooth scrolling",
+        "Dynamic campaign metrics presented inside industry-specific case studies",
+        "Case-study content shown on the site includes a luxury fashion brand story with +320% revenue growth, 2.5M+ reach and 8.5x ROAS, across Social Media, Influencer Marketing and Paid Ads",
+        "Interactive meeting request and booking form",
+        "Navigation for Services, Approach, Industries, Insights, Why Us and Contact",
+        "Sections: 01 Brand intro, 02 Approach, 03 Kinetic typography, 04 Case studies, 05 Booking form",
+        "Automated deployment through GitHub Actions"
+      ],
+      num:"HELLO tangi",impact:"a creative agency website built around motion \u2014 animated typography, scroll-driven transitions and case studies carry the pitch, and the booking form turns interest into a meeting request. Developed by Axsh Shreshtha.",
+      tech:"React \u00B7 TypeScript \u00B7 Tailwind CSS \u00B7 Vite \u00B7 Motion \u00B7 Anime.js \u00B7 Lenis \u00B7 GitHub Actions",
+      live:"https://axsh-py.github.io/Hellotangi/",
+      liveLabel:"Live Website",
+      media:[
+        {type:"video",src:"assets/asset-81ad7f6001c3.mp4",poster:"assets/asset-9b38370e20f1.png",alt:"Hello Tangi video walkthrough, developed by Axsh Shreshtha \u2014 the creative agency website at axsh-py.github.io/Hellotangi: animated HELLO tangi typography on a black hero with Services, Approach, Industries, Insights, Why Us and Contact navigation, beside a mobile luxury fashion brand case study showing +320% revenue growth, 2.5M+ reach and 8.5x ROAS; sections: 01 Brand intro, 02 Approach, 03 Kinetic typography, 04 Case studies, 05 Booking form"},
+        {src:"assets/asset-9b38370e20f1.png",alt:"Hello Tangi overview, developed by Axsh Shreshtha \u2014 an interactive digital marketing agency website with animated typography, scroll-driven transitions, dynamic campaign metrics, industry-specific case studies and an interactive meeting request form, above the Brand intro, Approach, Kinetic typography, Case studies and Booking form sections"}
+      ]},
+    dashboards:{cat:"Data & Analytics",year:"2024",title:"Executive KPI Dashboards",
+      desc:"Automated executive reporting and KPI dashboards via Power BI, fed by ETL pipelines that ingest, clean and structure data from multiple CRM and property management sources for real-time analytics.",
+      num:"50%",impact:"reduction in report preparation time for executive reporting.",
+      tech:"Power BI · ETL Pipelines · SQL · Python",
+      media:[
+        {src:"assets/asset-ae0a948c0769.png",alt:"Executive KPI Dashboards poster \u2014 manager Team Performance dashboard, Portfolio Demo data, answering \u201CShow me my team\u2019s performance for August\u201D with transactions, business volume, gross revenue, average contract value and average gross per transaction"}
+      ]}
+  };
+  var order = ["savoirsocial","savoirassistant","assistant","aiframes","rag","otminvoice","pipeline","ninebnb","savoirseo","savagentsai","website","savoirmayfair","triplink","hellotangi","dashboards"];
+  var works = Array.prototype.slice.call(document.querySelectorAll(".work"));
+
+  /* ---------- Filters (data-driven counts) ---------- */
+  var cats = [
+    {id:"all",label:"All Work"},
+    {id:"ai",label:"AI & Automation"},
+    {id:"data",label:"Data & Analytics"},
+    {id:"web",label:"Web Development"}
+  ];
+  var filtersEl = document.getElementById("filters");
+  cats.forEach(function(c,i){
+    var n = c.id==="all" ? works.length : works.filter(function(w){return w.getAttribute("data-cat")===c.id;}).length;
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "filter" + (i===0 ? " active" : "");
+    b.setAttribute("data-filter", c.id);
+    b.setAttribute("aria-pressed", i===0 ? "true" : "false");
+    b.innerHTML = c.label + ' <span class="count">' + n + "</span>";
+    filtersEl.appendChild(b);
+  });
+  var emptyMsg = document.getElementById("worksEmpty");
+  /* Reference column pattern, reassigned by visible index: 7 / 5+offset / 5 / 7+offset.
+     One swap on request: RAG sits narrower (5) and the OTM tile beside it wider (7+offset). */
+  function layoutWorks(){
+    var visible = works.filter(function(w){ return !w.classList.contains("hidden"); });
+    visible.forEach(function(w, i){
+      w.classList.remove("w7","w5","offset","md-half");
+      var p = i % 4;
+      if(p === 0){ w.classList.add("w7"); }
+      else if(p === 1){ w.classList.add("w5","offset","md-half"); }
+      else if(p === 2){ w.classList.add("w5","md-half"); }
+      else { w.classList.add("w7","offset"); }
+      var project = w.getAttribute("data-project");
+      if(project === "rag"){ w.classList.remove("w7","offset"); w.classList.add("w5"); }
+      else if(project === "otminvoice"){ w.classList.remove("w5"); w.classList.add("w7","offset"); }
+    });
+  }
+  layoutWorks();
+  filtersEl.addEventListener("click", function(e){
+    var btn = e.target.closest(".filter");
+    if(!btn || btn.classList.contains("active")) return;
+    filtersEl.querySelectorAll(".filter").forEach(function(b){
+      b.classList.remove("active"); b.setAttribute("aria-pressed","false");
+    });
+    btn.classList.add("active"); btn.setAttribute("aria-pressed","true");
+    var f = btn.getAttribute("data-filter");
+    var shown = 0;
+    works.forEach(function(w){
+      var match = f==="all" || w.getAttribute("data-cat")===f;
+      w.classList.toggle("hidden", !match);
+      if(match) shown++;
+    });
+    emptyMsg.style.display = shown===0 ? "block" : "none";
+    layoutWorks();
+    if(reduced) return;
+    /* Reference filter motion: visible cards fade/rise in with a small stagger */
+    var visible = works.filter(function(w){ return !w.classList.contains("hidden"); });
+    visible.forEach(function(w, i){
+      w.style.transition = "none";
+      w.style.opacity = "0";
+      w.style.transform = "translateY(30px)";
+      w.style.transitionDelay = (i * 0.07) + "s";
+    });
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        visible.forEach(function(w){
+          w.style.transition = "opacity .7s cubic-bezier(.22,.61,.36,1), transform .7s cubic-bezier(.22,.61,.36,1)";
+          w.style.opacity = "1";
+          w.style.transform = "translateY(0)";
+        });
+        setTimeout(function(){
+          visible.forEach(function(w){
+            w.style.transition = ""; w.style.transitionDelay = "";
+            w.style.opacity = ""; w.style.transform = "";
+          });
+        }, 700 + visible.length * 70 + 60);
+      });
+    });
+  });
+
+  /* ---------- Project dialog ---------- */
+  var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(reducedMotion){
+    document.querySelectorAll("video.art").forEach(function(v){ v.removeAttribute("autoplay"); v.preload = "none"; v.pause(); });
+  }
+  var dialog = document.getElementById("dialog");
+
+  var currentId = null, lastFocus = null;
+  function visibleIds(){
+    return works.filter(function(w){return !w.classList.contains("hidden");})
+                .map(function(w){return w.getAttribute("data-project");});
+  }
+  function renderDialog(id){
+    var p = projects[id]; if(!p) return;
+    currentId = id;
+    document.getElementById("dialogCat").textContent = p.cat + (p.year ? " \u00B7 " + p.year : "");
+    document.getElementById("dialogTitle").textContent = p.title;
+    var subtitleEl = document.getElementById("dialogSubtitle");
+    subtitleEl.textContent = p.subtitle || "";
+    subtitleEl.hidden = !p.subtitle;
+    var impactLine = /[0-9%]/.test(p.num) ? p.num + " \u2014 " + p.impact : p.impact.charAt(0).toUpperCase() + p.impact.slice(1);
+    document.getElementById("dialogDesc").textContent = p.desc + " " + impactLine;
+    var pointsEl = document.getElementById("dialogPoints");
+    pointsEl.innerHTML = "";
+    (p.points || []).forEach(function(point){
+      var li = document.createElement("li");
+      li.textContent = point;
+      pointsEl.appendChild(li);
+    });
+    pointsEl.hidden = !(p.points && p.points.length);
+    var liveEl = document.getElementById("dialogLive");
+    if(p.live){ liveEl.href = p.live; liveEl.innerHTML = (p.liveLabel || "Live Project") + ' <span aria-hidden="true">&#8599;</span>'; liveEl.hidden = false; }
+    else { liveEl.removeAttribute("href"); liveEl.hidden = true; }
+    var githubEl = document.getElementById("dialogGithub");
+    if(p.link){ githubEl.href = p.link; githubEl.hidden = false; }
+    else { githubEl.removeAttribute("href"); githubEl.hidden = true; }
+    var toolsEl = document.getElementById("dialogTools");
+    toolsEl.innerHTML = "";
+    p.tech.split(" \u00B7 ").forEach(function(t){
+      var li = document.createElement("li");
+      li.textContent = t;
+      toolsEl.appendChild(li);
+    });
+    var mediaWrap = document.querySelector(".dialog-media");
+    mediaWrap.innerHTML = "";
+    if(p.media && p.media.length){
+      p.media.forEach(function(m){
+        var f = document.createElement("div");
+        f.className = "frame";
+        if(m.type === "video"){
+          var vid = document.createElement("video");
+          vid.src = m.src;
+          if(m.poster) vid.poster = m.poster;
+          vid.width = m.width || 1440; vid.height = m.height || 900;
+          vid.muted = true; vid.loop = true; vid.playsInline = true;
+          vid.setAttribute("aria-label", m.alt);
+          if(reducedMotion){ vid.preload = "none"; vid.controls = true; }
+          else { vid.autoplay = true; vid.preload = "auto"; }
+          f.appendChild(vid);
+          mediaWrap.appendChild(f);
+          if(!reducedMotion){ var pr = vid.play(); if(pr && pr.catch) pr.catch(function(){}); }
+        } else {
+          var img = document.createElement("img");
+          img.src = m.src;
+          img.alt = m.alt;
+          f.appendChild(img);
+          mediaWrap.appendChild(f);
+        }
+      });
+    } else {
+      var card = document.querySelector('.work[data-project="' + id + '"] svg.art');
+      var frame = document.createElement("div");
+      frame.className = "frame";
+      frame.id = "dialogFrame";
+      if(card){
+        var clone = card.cloneNode(true);
+        clone.removeAttribute("class");
+        frame.appendChild(clone);
+      }
+      mediaWrap.appendChild(frame);
+    }
+    var ids = visibleIds();
+    var idx = ids.indexOf(id);
+    document.getElementById("dialogPrevTitle").textContent = projects[ids[(idx - 1 + ids.length) % ids.length]].title;
+    document.getElementById("dialogNextTitle").textContent = projects[ids[(idx + 1) % ids.length]].title;
+    dialog.scrollTop = 0;
+  }
+  function openDialog(id){
+    lastFocus = document.activeElement;
+    renderDialog(id);
+    dialog.classList.add("open");
+    dialog.setAttribute("aria-hidden","false");
+    document.body.classList.add("locked");
+    document.getElementById("dialogClose").focus();
+  }
+  function closeDialog(){
+    dialog.querySelectorAll("video").forEach(function(v){ v.pause(); });
+    dialog.classList.remove("open");
+    dialog.setAttribute("aria-hidden","true");
+    document.body.classList.remove("locked");
+    if(lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+  function step(dir){
+    var ids = visibleIds();
+    var idx = ids.indexOf(currentId);
+    var next = ids[(idx + dir + ids.length) % ids.length];
+    renderDialog(next);
+  }
+  works.forEach(function(w){
+    w.addEventListener("click", function(){ openDialog(w.getAttribute("data-project")); });
+  });
+  document.getElementById("dialogClose").addEventListener("click", closeDialog);
+  document.getElementById("dialogPrev").addEventListener("click", function(){ step(-1); });
+  document.getElementById("dialogNext").addEventListener("click", function(){ step(1); });
+  document.addEventListener("keydown", function(e){
+    if(document.getElementById("enquiryBackdrop").classList.contains("open")) return;
+    if(!dialog.classList.contains("open")) return;
+    if(e.key === "Escape") closeDialog();
+    if(e.key === "ArrowRight") step(1);
+    if(e.key === "ArrowLeft") step(-1);
+  });
+
+  /* ---------- Header, scrollspy, back-to-top, parallax ---------- */
+  var header = document.getElementById("header");
+  var backTop = document.getElementById("backTop");
+  var spyLinks = document.querySelectorAll("[data-spy]");
+  var sections = ["home","works","about","experience","contact"].map(function(id){return document.getElementById(id);});
+  var ghosts = document.querySelectorAll("[data-ghost]");
+  var floatCards = document.querySelectorAll("[data-parallax]");
+  var heroPortrait = document.getElementById("heroPortrait");
+  var ticking = false;
+  function onScroll(){
+    var y = window.scrollY;
+    header.classList.toggle("scrolled", y > 10);
+    var showTop = y > 650; backTop.classList.toggle("show", showTop); backTop.setAttribute("aria-hidden", showTop ? "false" : "true"); backTop.tabIndex = showTop ? 0 : -1;
+    var pos = y + window.innerHeight * 0.38, current = "home";
+    sections.forEach(function(s){ if(s && s.offsetTop <= pos) current = s.id; });
+    spyLinks.forEach(function(a){ a.classList.toggle("active", a.getAttribute("data-spy") === current); });
+    if(!reduced){
+      ghosts.forEach(function(g){
+        var r = g.parentElement.getBoundingClientRect();
+        if(r.bottom > 0 && r.top < window.innerHeight){
+          g.style.transform = "translateX(" + (-(window.innerHeight - r.top) * 0.035) + "px)";
+        }
+      });
+      if(y < window.innerHeight * 1.2){
+        floatCards.forEach(function(c){
+          var f = parseFloat(c.getAttribute("data-parallax"));
+          c.style.translate = "0 " + (y * f) + "px";
+        });
+        if(heroPortrait && y > 0) heroPortrait.style.translate = "0 " + (y * 0.045) + "px";
+      }
+    }
+    ticking = false;
+  }
+  window.addEventListener("scroll", function(){
+    if(!ticking){ ticking = true; requestAnimationFrame(onScroll); }
+  }, {passive:true});
+  onScroll();
+  backTop.addEventListener("click", function(){ smoothTo(0); });
+
+  /* ---------- Smooth eased anchor scrolling ---------- */
+  function smoothTo(targetY){
+    if(reduced){ window.scrollTo(0, targetY); return; }
+    var startY = window.scrollY, diff = targetY - startY, start = null, dur = 950;
+    function ease(t){ return t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3)/2; }
+    function frame(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start)/dur, 1);
+      window.scrollTo(0, startY + diff * ease(p));
+      if(p < 1) requestAnimationFrame(frame);
+    }
+    requestAnimationFrame(frame);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href");
+      if(id.length < 2) return;
+      var el = document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      document.body.classList.remove("menu-open");
+      document.getElementById("burger").setAttribute("aria-expanded","false");
+      var mm2 = document.getElementById("mobileMenu");
+      mm2.setAttribute("aria-hidden","true"); mm2.setAttribute("inert","");
+      smoothTo(Math.max(el.offsetTop - (id === "#home" ? 0 : 40), 0));
+      history.replaceState(null, "", id);
+    });
+  });
+
+  /* ---------- Mobile menu ---------- */
+  var burger = document.getElementById("burger");
+  burger.addEventListener("click", function(){
+    var open = document.body.classList.toggle("menu-open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.classList.toggle("locked", open);
+    var mm = document.getElementById("mobileMenu");
+    mm.setAttribute("aria-hidden", open ? "false" : "true");
+    if(open){ mm.removeAttribute("inert"); } else { mm.setAttribute("inert",""); }
+  });
+  document.querySelectorAll("#mobileMenu a").forEach(function(a){
+    a.addEventListener("click", function(){ document.body.classList.remove("locked"); });
+  });
+
+  /* ---------- Reveal on scroll ---------- */
+  var revealEls = document.querySelectorAll(".reveal");
+  if(!reduced && "IntersectionObserver" in window){
+    document.body.classList.add("clip-works");
+    var clipIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); clipIO.unobserve(e.target); }
+      });
+    }, {threshold: 0, rootMargin: "0px 0px -12% 0px"});
+    document.querySelectorAll(".work-visual").forEach(function(v){ clipIO.observe(v); });
+  }
+  if("IntersectionObserver" in window && !reduced){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    }, {threshold: 0.05, rootMargin: "0px 0px 18% 0px"});
+    revealEls.forEach(function(el){ io.observe(el); });
+    var revealCheck = function(){
+      revealEls.forEach(function(el){
+        if(!el.classList.contains("in") && el.getBoundingClientRect().top < window.innerHeight * 1.12){
+          el.classList.add("in"); io.unobserve(el);
+        }
+      });
+    };
+    window.addEventListener("scroll", revealCheck, {passive:true});
+    window.addEventListener("resize", revealCheck);
+    revealCheck();
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* ---------- Copy email ---------- */
+  document.querySelectorAll(".copy-email").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var email = "axshshre.03@gmail.com";
+      function done(){
+        if(btn.classList.contains("copy-btn")){
+          var old = btn.textContent;
+          btn.textContent = "Copied ✓";
+          setTimeout(function(){ btn.textContent = old; }, 2000);
+        } else {
+          btn.style.background = "var(--copper)";
+          btn.style.color = "#fff";
+          setTimeout(function(){ btn.style.background = ""; btn.style.color = ""; }, 1600);
+        }
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(email).then(done).catch(function(){ fallback(); });
+      } else fallback();
+      function fallback(){
+        var ta = document.createElement("textarea");
+        ta.value = email; ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand("copy"); }catch(err){}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+  /* ---------- Client enquiry popup ---------- */
+  var enquiryBackdrop = document.getElementById("enquiryBackdrop");
+  var enquiryPanel = document.getElementById("enquiryPanel");
+  var enquiryForm = document.getElementById("enquiryForm");
+  var enquirySuccess = document.getElementById("enquirySuccess");
+  var enquiryStatus = document.getElementById("enquiryStatus");
+  var enquirySubmit = document.getElementById("enquirySubmit");
+  var enquiryCloseBtn = document.getElementById("enquiryClose");
+  var enquiryLastFocus = null;
+  var enquirySending = false;
+  var enquirySent = false;
+
+  function enquiryField(id){ return document.getElementById(id); }
+  function setFieldError(input, errorId, invalid){
+    input.setAttribute("aria-invalid", invalid ? "true" : "false");
+    document.getElementById(errorId).classList.toggle("show", invalid);
+    return !invalid;
+  }
+  function openEnquiry(trigger){
+    enquiryLastFocus = trigger || document.activeElement;
+    if(enquirySent){
+      enquiryForm.reset();
+      enquiryForm.hidden = false;
+      enquirySuccess.hidden = true;
+      enquiryStatus.className = "enquiry-status";
+      enquiryStatus.textContent = "";
+      enquirySent = false;
+    }
+    if(trigger && trigger.hasAttribute("data-enquiry-similar")){
+      var titleEl = document.getElementById("dialogTitle");
+      var msg = enquiryField("enquiryMessage");
+      if(titleEl && titleEl.textContent && !msg.value){
+        msg.value = "Hi Axsh, I'd like to discuss a project similar to \"" + titleEl.textContent + "\". ";
+      }
+    }
+    /* close the mobile menu underneath, if it was the entry point */
+    if(document.body.classList.contains("menu-open")){
+      document.body.classList.remove("menu-open");
+      burger.setAttribute("aria-expanded","false");
+      burger.setAttribute("aria-label","Open menu");
+      var mm = document.getElementById("mobileMenu");
+      mm.setAttribute("aria-hidden","true"); mm.setAttribute("inert","");
+    }
+    enquiryBackdrop.hidden = false;
+    document.body.classList.add("locked");
+    requestAnimationFrame(function(){
+      enquiryBackdrop.classList.add("open");
+      if(window.innerWidth > 760){ enquiryField("enquiryName").focus(); }
+      else { enquiryPanel.focus(); }
+    });
+  }
+  function closeEnquiry(){
+    if(enquirySending) return;
+    enquiryBackdrop.classList.remove("open");
+    if(!dialog.classList.contains("open")) document.body.classList.remove("locked");
+    setTimeout(function(){ enquiryBackdrop.hidden = true; }, reduced ? 0 : 360);
+    if(enquiryLastFocus && enquiryLastFocus.focus) enquiryLastFocus.focus();
+  }
+  document.querySelectorAll("[data-enquiry-open]").forEach(function(btn){
+    btn.addEventListener("click", function(){ openEnquiry(btn); });
+  });
+  enquiryCloseBtn.addEventListener("click", closeEnquiry);
+  document.getElementById("enquiryDone").addEventListener("click", closeEnquiry);
+  enquiryBackdrop.addEventListener("click", function(e){
+    if(e.target === enquiryBackdrop) closeEnquiry();
+  });
+  enquiryBackdrop.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){ e.preventDefault(); closeEnquiry(); return; }
+    if(e.key !== "Tab") return;
+    var focusable = Array.prototype.filter.call(
+      enquiryPanel.querySelectorAll("button, input, select, textarea, a[href]"),
+      function(el){ return !el.disabled && el.offsetParent !== null && el.tabIndex !== -1; }
+    );
+    if(!focusable.length) return;
+    var first = focusable[0], last = focusable[focusable.length - 1];
+    if(e.shiftKey && (document.activeElement === first || document.activeElement === enquiryPanel)){
+      e.preventDefault(); last.focus();
+    } else if(!e.shiftKey && document.activeElement === last){
+      e.preventDefault(); first.focus();
+    }
+  });
+  ["enquiryName","enquiryEmail","enquiryMessage"].forEach(function(id){
+    enquiryField(id).addEventListener("input", function(){
+      this.removeAttribute("aria-invalid");
+      var err = document.getElementById(id + "Error");
+      if(err) err.classList.remove("show");
+    });
+  });
+
+  enquiryForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    if(enquirySending) return;
+    var name = enquiryField("enquiryName");
+    var email = enquiryField("enquiryEmail");
+    var message = enquiryField("enquiryMessage");
+    var okName = setFieldError(name, "enquiryNameError", !name.value.trim());
+    var okEmail = setFieldError(email, "enquiryEmailError",
+      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()));
+    var okMessage = setFieldError(message, "enquiryMessageError", !message.value.trim());
+    if(!(okName && okEmail && okMessage)){
+      ( !okName ? name : (!okEmail ? email : message) ).focus();
+      return;
+    }
+    var data = {
+      "Name": name.value.trim(),
+      "Email": email.value.trim(),
+      "Company": enquiryField("enquiryCompany").value.trim() || "Not provided",
+      "Project Type": enquiryField("enquiryType").value || "Not specified",
+      "Budget": enquiryField("enquiryBudget").value || "Not specified",
+      "Message": message.value.trim(),
+      "_subject": "New project enquiry from portfolio",
+      "_replyto": email.value.trim(),
+      "_template": "table",
+      "_honey": enquiryField("enquiryHoney").value
+    };
+    function showSuccess(){
+      enquirySent = true;
+      enquiryForm.hidden = true;
+      enquirySuccess.hidden = false;
+      document.getElementById("enquiryDone").focus();
+    }
+    function showError(){
+      var body = "Name: " + data["Name"] + "\nEmail: " + data["Email"] +
+        "\nCompany: " + data["Company"] + "\nProject Type: " + data["Project Type"] +
+        "\nBudget: " + data["Budget"] + "\n\n" + data["Message"];
+      var mailto = "mailto:axshshre.03@gmail.com?subject=" +
+        encodeURIComponent("New project enquiry from portfolio") +
+        "&body=" + encodeURIComponent(body);
+      enquiryStatus.className = "enquiry-status error show";
+      enquiryStatus.innerHTML = "Sorry, your enquiry could not be sent just now. " +
+        "Please try again, or <a href=\"" + mailto + "\">send it via your email app instead</a> " +
+        "&mdash; it will be addressed to axshshre.03@gmail.com with your message filled in.";
+    }
+    /* honeypot filled = bot: pretend success, send nothing */
+    if(data["_honey"]){ showSuccess(); return; }
+
+    enquirySending = true;
+    enquiryCloseBtn.disabled = true;
+    enquirySubmit.disabled = true;
+    enquirySubmit.innerHTML = "<span class=\"spinner\" aria-hidden=\"true\"></span> Sending&hellip;";
+    enquiryStatus.className = "enquiry-status";
+    enquiryStatus.textContent = "";
+
+    var controller = ("AbortController" in window) ? new AbortController() : null;
+    var timer = controller ? setTimeout(function(){ controller.abort(); }, 20000) : null;
+    fetch("https://formsubmit.co/ajax/axshshre.03@gmail.com", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify(data),
+      signal: controller ? controller.signal : undefined
+    }).then(function(res){
+      return res.json().catch(function(){ return {}; }).then(function(json){
+        if(!res.ok || !(json.success === true || json.success === "true")){
+          throw new Error("FormSubmit rejected the enquiry");
+        }
+        showSuccess();
+      });
+    }).catch(function(){
+      showError();
+    }).then(function(){
+      if(timer) clearTimeout(timer);
+      enquirySending = false;
+      enquiryCloseBtn.disabled = false;
+      enquirySubmit.disabled = false;
+      enquirySubmit.innerHTML = "Send Enquiry <span class=\"arr\">&#8599;</span>";
+    });
+  });
+
+})();
+</script>
+</body>
+</html>
