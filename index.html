@@ -166,32 +166,61 @@ body.menu-open .burger i:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
 }
 .float-card:hover .badge-spark{transform:rotate(24deg) scale(1.12)}
 
-/* Card B — Automation Impact (top, dark) */
-.float-top .badge-panel{aspect-ratio:1;background:var(--ink);color:#F4F0E9;padding:9cqw}
-.impact-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.impact-head .badge-kicker{color:#C9C4BB}
-.impact-head .badge-spark{width:11cqw;height:11cqw;font-size:6cqw;transform:rotate(12deg)}
-.float-top:hover .impact-head .badge-spark{transform:rotate(36deg) scale(1.12)}
-.impact-num{
-  font-family:"Poppins",sans-serif;font-weight:600;line-height:1;letter-spacing:-.02em;
-  font-size:52px;font-size:25cqw;margin-top:3cqw;
+/* Card B — weekly time saved, as a pinned notebook note (top) */
+.float-top .badge-panel{
+  aspect-ratio:1;color:var(--ink);
+  padding:9.5cqw 8.5cqw 7.5cqw 12.5cqw;
+  background:
+    linear-gradient(90deg,transparent 0 7.5cqw,rgba(138,90,59,.38) 7.5cqw calc(7.5cqw + 1px),transparent calc(7.5cqw + 1px)),
+    repeating-linear-gradient(180deg,transparent 0 11.5cqw,rgba(21,20,19,.06) 11.5cqw calc(11.5cqw + 1px)),
+    #FBF7EF;
+  transition:transform .55s var(--ease);
 }
-.impact-num em{font-style:normal;color:#E0A878}
-.impact-label{font-size:12px;font-size:6cqw;color:#C9C4BB;line-height:1.3;margin-top:auto;padding-top:3cqw}
-.impact-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;margin-top:3.5cqw}
-.impact-pill{
-  font-size:11px;font-size:5.6cqw;font-weight:600;white-space:nowrap;line-height:1;
-  color:var(--ink);background:#E0A878;border-radius:999px;padding:2.6cqw 4cqw;
-  transform:rotate(-2.5deg);
+.float-top:hover .badge-panel{transform:rotate(-1.1deg)}
+/* strip of tape holding the note up */
+.float-top .badge-panel::before{
+  content:"";position:absolute;top:-2.6cqw;left:54%;z-index:2;
+  width:34cqw;height:7.5cqw;transform:translateX(-50%) rotate(-3deg);
+  background:rgba(224,168,120,.42);
+  border-left:1px dashed rgba(138,90,59,.35);border-right:1px dashed rgba(138,90,59,.35);
+  box-shadow:0 1px 3px rgba(30,25,18,.08);
 }
-.impact-bars{display:flex;align-items:flex-end;gap:1.8cqw;height:17cqw}
-.impact-bars i{display:block;width:3.4cqw;background:#4A463F;transform-origin:bottom;animation:barGrow .8s var(--ease) both}
-.impact-bars i:nth-child(1){height:38%;animation-delay:.55s}
-.impact-bars i:nth-child(2){height:55%;animation-delay:.65s}
-.impact-bars i:nth-child(3){height:48%;background:var(--copper);animation-delay:.75s}
-.impact-bars i:nth-child(4){height:76%;background:#DDD9D3;animation-delay:.85s}
-.impact-bars i:nth-child(5){height:100%;background:#E0A878;animation-delay:.95s}
-@keyframes barGrow{from{transform:scaleY(.15)}to{transform:scaleY(1)}}
+.note-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px}
+.note-eyebrow{
+  font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  font-size:10px;font-size:4.5cqw;letter-spacing:.17em;text-transform:uppercase;
+  color:var(--copper);white-space:nowrap;line-height:1.3;
+}
+.note-index{
+  font-family:Georgia,"Times New Roman",serif;font-style:italic;
+  font-size:11px;font-size:5cqw;color:var(--muted);line-height:1;
+}
+.note-num{
+  font-family:Georgia,"Times New Roman",serif;font-weight:700;
+  font-size:58px;font-size:27.5cqw;line-height:.98;letter-spacing:-.015em;
+  margin-top:3cqw;transform:rotate(-1deg);transform-origin:left center;
+}
+.note-num .tilde{font-style:italic;font-weight:400;color:var(--copper);font-size:.6em;vertical-align:.34em;margin-right:.05em}
+.note-num em{font-style:italic;font-weight:400;color:var(--copper);font-size:.7em;margin-left:.04em}
+.note-squiggle{display:block;width:52cqw;height:auto;margin-top:1.2cqw;overflow:visible}
+.note-squiggle path{
+  fill:none;stroke:var(--copper);stroke-width:2.6;stroke-linecap:round;
+  animation:drawLine .8s var(--ease) 1.55s both;
+}
+@keyframes drawLine{from{stroke-dasharray:150;stroke-dashoffset:150}to{stroke-dasharray:150;stroke-dashoffset:0}}
+.note-line{font-size:13px;font-size:6cqw;line-height:1.32;margin-top:2.6cqw;color:#3A362F}
+.note-line em{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-size:1.12em;color:var(--copper)}
+.note-ticks{
+  list-style:none;margin-top:auto;padding-top:3.4cqw;
+  border-top:1px dashed rgba(138,90,59,.4);
+  display:flex;flex-direction:column;gap:1.1cqw;
+}
+.note-ticks li{
+  display:flex;align-items:center;gap:2.6cqw;white-space:nowrap;
+  font-size:11.5px;font-size:5.1cqw;line-height:1.35;color:#3A362F;
+}
+.note-ticks svg{width:5.6cqw;height:auto;flex:none;overflow:visible}
+.note-ticks svg path{fill:none;stroke:var(--copper);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 
 /* Card A — AI Agent Live (bottom, cream) */
 .float-bottom .badge-panel{aspect-ratio:8/7;background:var(--bg);color:var(--ink);padding:7.5cqw}
@@ -747,19 +776,20 @@ footer{padding:0 0 calc(38px + max(env(safe-area-inset-bottom,0px),var(--bottom-
         <div class="portrait-frame">
           <img class="portrait" id="heroPortrait" src="assets/asset-7d735128234f.jpg" alt="Portrait of Axsh Shreshtha, Head of AI and AI Automation Specialist">
         </div>
-        <div class="float-card float-top" data-parallax="0.05" role="img" aria-label="Automation impact badge: 70 percent fewer ad-hoc requests, about 20 hours saved per week">
+        <div class="float-card float-top" data-parallax="0.05" role="img" aria-label="Note badge: about 20 hours saved per week, back to the team every week — reports auto-sent, 70 percent fewer ad-hoc requests">
           <div class="bob" aria-hidden="true">
             <div class="badge-panel">
-              <div class="impact-head">
-                <span class="badge-kicker">Automation<br>Impact</span>
-                <span class="badge-spark">&#10022;</span>
+              <div class="note-head">
+                <span class="note-eyebrow">Weekly time saved</span>
+                <span class="note-index">&#8470;01</span>
               </div>
-              <p class="impact-num">70<em>%</em></p>
-              <p class="impact-label">fewer ad-hoc requests</p>
-              <div class="impact-foot">
-                <span class="impact-pill">~20h saved / week</span>
-                <span class="impact-bars"><i></i><i></i><i></i><i></i><i></i></span>
-              </div>
+              <p class="note-num"><span class="tilde">~</span>20<em>h</em></p>
+              <svg class="note-squiggle" viewBox="0 0 120 10" aria-hidden="true"><path d="M3 6.5 C 24 2.5, 44 9, 64 5.5 S 104 3, 117 6"/></svg>
+              <p class="note-line">back to the team,<br><em>every week.</em></p>
+              <ul class="note-ticks">
+                <li><svg viewBox="0 0 15 12" aria-hidden="true"><path d="M1.5 7 L5.5 10.5 L13.5 1.5"/></svg>reports auto-sent</li>
+                <li><svg viewBox="0 0 15 12" aria-hidden="true"><path d="M1.5 7 L5.5 10.5 L13.5 1.5"/></svg>70% fewer ad-hoc asks</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -834,7 +864,7 @@ footer{padding:0 0 calc(38px + max(env(safe-area-inset-bottom,0px),var(--bottom-
 
       <button class="work ratio-wide" data-cat="ai" data-project="aiframes">
         <span class="work-visual">
-          <img class="art" src="assets/asset-49bbbc9e942b.png" alt="AI Frames desktop preview — AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, with automated desktop setup, a model library and an OpenAI assistant" loading="lazy" style="background:#07070d">
+          <img class="art" src="assets/asset-49bbbc9e942b.png" alt="AI Frames desktop preview &mdash; AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, with automated desktop setup, a model library and an OpenAI assistant" loading="lazy" style="background:#07070d">
           <span class="work-overlay" aria-hidden="true"><span class="work-cta">View project &#8599;</span></span>
         </span>
         <span class="work-info">
@@ -1373,7 +1403,7 @@ footer{padding:0 0 calc(38px + max(env(safe-area-inset-bottom,0px),var(--bottom-
       tech:"Python \u00B7 Electron \u00B7 JavaScript \u00B7 Node.js \u00B7 PyTorch \u00B7 OpenAI API \u00B7 ComfyUI",
       link:"https://github.com/Axsh-py/Ai_frames",
       media:[
-        {src:"assets/asset-74c1f39e20f6.gif",alt:"Animated AI Frames desktop walkthrough \u2014 AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, showing local GPU and storage setup, with the workflow 01 Desktop setup, 02 Model library, 03 OpenAI assistant"},
+        {type:"video",src:"assets/asset-05fed87afa18.mp4",poster:"assets/asset-49bbbc9e942b.png",width:1440,height:900,alt:"AI Frames desktop video walkthrough \u2014 AI images and video, locally: create on your own GPU with a desktop app built on ComfyUI, showing local GPU and storage setup, with the workflow 01 Desktop setup, 02 Model library, 03 OpenAI assistant"},
         {src:"assets/asset-49bbbc9e942b.png",alt:"AI Frames desktop preview overview \u2014 your models, your computer: local GPU setup with models, media and results kept in chosen folders, above the three-step workflow of desktop setup, model library and OpenAI assistant"}
       ]},
     rag:{cat:"AI & Automation",year:"2025",title:"RAG Document Intelligence System",
@@ -1510,7 +1540,7 @@ footer{padding:0 0 calc(38px + max(env(safe-area-inset-bottom,0px),var(--bottom-
       live:"https://mayfair.savoirproperties.com",
       liveLabel:"Live Website",
       media:[
-        {src:"assets/asset-342836ca1b8d.gif",alt:"Animated Savoir \u00D7 Mayfair walkthrough, developed by Axsh Shreshtha \u2014 the real estate website at mayfair.savoirproperties.com: \u201CYour home in Dubai. A welcome in London.\u201D with live London and Dubai clocks, Book a Consultation and View Residences, beside a mobile view with London and Dubai office cards and Call, WhatsApp and Book actions; sections: 01 Welcome, 02 The partnership, 03 Dubai residences, 04 Private consultation"},
+        {type:"video",src:"assets/asset-f907d7a817d7.mp4",poster:"assets/asset-e41509fb8b61.jpg",width:1440,height:900,alt:"Savoir \u00D7 Mayfair video walkthrough, developed by Axsh Shreshtha \u2014 the real estate website at mayfair.savoirproperties.com: \u201CYour home in Dubai. A welcome in London.\u201D with live London and Dubai clocks, Book a Consultation and View Residences, beside a mobile view with London and Dubai office cards and Call, WhatsApp and Book actions; sections: 01 Welcome, 02 The partnership, 03 Dubai residences, 04 Private consultation"},
         {src:"assets/asset-e41509fb8b61.jpg",alt:"Savoir \u00D7 Mayfair overview, developed by Axsh Shreshtha \u2014 Savoir Priv\u00E9 Properties as the exclusive Mayfair International member in Dubai, partnership from 20 Nov 2026, established 1995, +470 offices, with live London and Dubai clocks above the Welcome, partnership, Dubai residences and private consultation sections"}
       ]},
     triplink:{cat:"Web Development",year:"2026",title:"Triplink Tours",
